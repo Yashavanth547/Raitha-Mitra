@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="{{ locale }}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ _('Raitha Mitra') }} — {{ _('Crop Disease Detection & Organic Advisory') }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="{{ url_for('index') }}" class="brand">{{ _('Raitha Mitra') }}</a>
+      <nav class="nav-links" aria-label="{{ _('Primary navigation') }}">
+        <a href="#diagnose" class="nav-link active">{{ _('Diagnose') }}</a>
+        <a href="#crop-grid" class="nav-link">{{ _('Select Crop') }}</a>
+        <a href="#advisory-panel" class="nav-link">{{ _('Organic Advisory') }}</a>
+      </nav>
+      <div class="lang-switch">
+        {% if locale == 'kn' %}
+          <a href="{{ url_for('set_language', lang='en') }}" class="btn-lang">English</a>
+        {% else %}
+          <a href="{{ url_for('set_language', lang='kn') }}" class="btn-lang">ಕನ್ನಡ</a>
+        {% endif %}
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="diagnose">
+    <section class="hero-strip">
+      <h1>{{ _('AI Leaf Disease Diagnostics & Organic Field Advisory') }}</h1>
+      <p class="hero-sub">
+        {{ _('Upload a close-up leaf photo. CLIP ViT-B/32 validates crop foliage before MobileNetV2 predicts across 16 PlantVillage classes.') }}
+      </p>
+    </section>
+
+    <section class="workspace-grid">
+      <!-- Left Column: Crop Selection + Upload -->
+      <div class="panel">
+        <div class="section-block" id="crop-grid">
+          <div class="section-header">
+            <h2>{{ _('1. Select Crop Type') }}</h2>
+            <span class="meta-text">{{ _('Optional context filter') }}</span>
+          </div>
+          <div class="crop-grid" role="radiogroup" aria-label="{{ _('Crop selector') }}">
+            {% for crop in crops %}
+              <button
+                type="button"
+                class="crop-card {% if loop.first %}selected{% endif %}"
+                data-crop-id="{{ crop.id }}"
+                aria-pressed="{{ 'true' if loop.first else 'false' }}"
+              >
+                <span class="crop-name">{{ crop.name }}</span>
+                <span class="crop-count tabular">{{ crop.count }} {{ _('classes') }}</span>
+              </button>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="section-block">
+          <div class="section-header">
+            <h2>{{ _('2. Upload Leaf Specimen') }}</h2>
+            <span class="meta-text">{{ _('JPG, PNG or WEBP · Max 10 MB') }}</span>
+          </div>
+
+          <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="{{ _('Upload leaf image') }}">
+            <input type="file" id="file-input" accept="image/png,image/jpeg,image/webp" hidden />
+            <div id="dropzone-empty" class="dropzone-empty">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 16V4m0 0-4 4m4-4 4 4" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" />
+              </svg>
+              <p class="drop-title">{{ _('Drag and drop a leaf photo here') }}</p>
+              <p class="drop-hint">{{ _('or click to browse from your device') }}</p>
+            </div>
+
+            <div id="preview-wrap" class="preview-wrap hidden">
+              <img id="preview-img" alt="{{ _('Selected leaf preview') }}" />
+              <div class="preview-meta">
+                <span id="preview-name" class="file-name"></span>
+                <button type="button" id="clear-btn" class="btn-ghost">{{ _('Remove') }}</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="action-row">
+            <button type="button" id="analyze-btn" class="btn-primary" disabled>
+              {{ _('Analyze Leaf') }}
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Gatekeeper Alert / Diagnostic Results -->
+      <div class="panel" id="advisory-panel">
+        <div id="state-idle" class="state-box">
+          <h2>{{ _('Diagnostic & Organic Advisory Report') }}</h2>
+          <p class="muted">
+            {{ _('Select a crop and upload a leaf image to run the two-stage inspection pipeline.') }}
+          </p>
+          <ol class="pipeline-list">
+            <li>
+              <strong>{{ _('Stage 1 · CLIP ViT-B/32 Gatekeeper') }}</strong>
+              <span>{{ _('Rejects human faces, vehicles, or non-crop photos with HTTP 422.') }}</span>
+            </li>
+            <li>
+              <strong>{{ _('Stage 2 · MobileNetV2 Classifier') }}</strong>
+              <span>{{ _('Predicts healthy or diseased state across 16 PlantVillage classes.') }}</span>
+            </li>
+            <li>
+              <strong>{{ _('Stage 3 · Organic Treatment Mapping') }}</strong>
+              <span>{{ _('Provides dosage-level organic sprays and field prevention steps.') }}</span>
+            </li>
+          </ol>
+        </div>
+
+        <div id="state-loading" class="state-box hidden">
+          <h2>{{ _('Inspecting leaf specimen...') }}</h2>
+          <p class="muted">{{ _('Running CLIP foliage check and MobileNetV2 disease inference.') }}</p>
+          <div class="skeleton-bar"></div>
+          <div class="skeleton-bar short"></div>
+          <div class="skeleton-bar"></div>
+        </div>
+
+        <div id="state-error" class="alert-box hidden" role="alert">
+          <div class="alert-head">
+            <span id="error-status" class="mono-code">HTTP 422</span>
+            <h3>{{ _('Image Rejected by Gatekeeper') }}</h3>
+          </div>
+          <p id="error-message"></p>
+          <p id="error-detail" class="muted"></p>
+        </div>
+
+        <div id="state-result" class="result-wrap hidden">
+          <div class="result-top">
+            <div>
+              <div id="result-meta" class="meta-line"></div>
+              <h2 id="result-disease"></h2>
+              <p id="result-pathogen" class="muted"></p>
+            </div>
+            <div class="confidence-box">
+              <span class="meta-text">{{ _('Confidence') }}</span>
+              <strong id="result-confidence" class="tabular"></strong>
+            </div>
+          </div>
+
+          <p id="result-summary" class="summary-text"></p>
+
+          <div class="divider"></div>
+
+          <div class="advisory-section">
+            <h3>{{ _('Observed Symptoms') }}</h3>
+            <ul id="result-symptoms" class="bullet-list"></ul>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="advisory-section">
+            <h3>{{ _('Organic Treatments & Dosage') }}</h3>
+            <ul id="result-treatments" class="bullet-list accent"></ul>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="advisory-section">
+            <h3>{{ _('Prevention Methods') }}</h3>
+            <ul id="result-prevention" class="bullet-list"></ul>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="advisory-section">
+            <h3>{{ _('Top-3 Class Probabilities') }}</h3>
+            <div id="result-alternatives" class="prob-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    window.RAITHA_I18N = {
+      analyzing: "{{ _('Analyzing...') }}",
+      analyze: "{{ _('Analyze Leaf') }}",
+      healthyLabel: "{{ _('Healthy') }}",
+      severityPrefix: "{{ _('Severity') }}",
+      gatekeeperScore: "{{ _('CLIP Leaf Score') }}",
+      detectedOther: "{{ _('Detected non-crop category') }}"
+    };
+  </script>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
