@@ -1,0 +1,229 @@
+# Kannada translations for Raitha Mitra.
+# Copyright (C) 2026 Raitha Mitra
+# This file is distributed under the same license as the Raitha Mitra project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Raitha Mitra 1.0\n"
+"Report-Msgid-Bugs-To: support@raithamitra.local\n"
+"POT-Creation-Date: 2026-11-26 05:30+0530\n"
+"PO-Revision-Date: 2026-11-26 05:35+0530\n"
+"Last-Translator: Raitha Mitra Localization Team\n"
+"Language-Team: kn\n"
+"Language: kn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: app.py
+msgid "All Crops"
+msgstr "ಎಲ್ಲಾ ಬೆಳೆಗಳು"
+
+#: app.py
+msgid "Tomato"
+msgstr "ಟೊಮ್ಯಾಟೊ"
+
+#: app.py
+msgid "Potato"
+msgstr "ಆಲೂಗಡ್ಡೆ"
+
+#: app.py
+msgid "Bell Pepper"
+msgstr "ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ"
+
+#: app.py
+msgid "Corn (Maize)"
+msgstr "ಮೆಕ್ಕೆಜೋಳ"
+
+#: app.py
+msgid "Apple"
+msgstr "ಸೇಬು"
+
+#: app.py
+msgid "Grape"
+msgstr "ದ್ರಾಕ್ಷಿ"
+
+#: app.py
+msgid "No image file provided."
+msgstr "ಯಾವುದೇ ಚಿತ್ರದ ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿಲ್ಲ."
+
+#: app.py
+msgid "Unsupported file format. Upload JPG, PNG, or WEBP."
+msgstr "ಬೆಂಬಲವಿಲ್ಲದ ಫೈಲ್ ಪ್ರಕಾರ. ದಯವಿಟ್ಟು JPG, PNG, ಅಥವಾ WEBP ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+
+#: app.py
+msgid "Unable to decode image file."
+msgstr "ಚಿತ್ರದ ಫೈಲ್ ಅನ್ನು ಓದಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+
+#: app.py
+msgid "Non-crop image rejected by CLIP gatekeeper. Please upload a clear photograph of a plant leaf."
+msgstr "CLIP ಗೇಟ್‌ಕೀಪರ್ ಬೆಳೆಯಲ್ಲದ ಚಿತ್ರವನ್ನು ತಿರಸ್ಕರಿಸಿದೆ. ದಯವಿಟ್ಟು ಸಸ್ಯದ ಎಲೆಯ ಸ್ಪಷ್ಟವಾದ ಫೋಟೋವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+
+#: app.py
+msgid "Advisory entry not found for predicted class."
+msgstr "ಗುರುತಿಸಲಾದ ರೋಗಕ್ಕೆ ಸಲಹಾ ಮಾಹಿತಿ ಲಭ್ಯವಿಲ್ಲ."
+
+#: templates/index.html
+msgid "Raitha Mitra"
+msgstr "ರೈತ ಮಿತ್ರ"
+
+#: templates/index.html
+msgid "Crop Disease Detection & Organic Advisory"
+msgstr "ಬೆಳೆ ರೋಗ ಪತ್ತೆ ಮತ್ತು ಸಾವಯವ ಚಿಕಿತ್ಸಾ ಸಲಹೆ"
+
+#: templates/index.html
+msgid "Primary navigation"
+msgstr "ಮುಖ್ಯ ನ್ಯಾವಿಗೇಷನ್"
+
+#: templates/index.html
+msgid "Diagnose"
+msgstr "ರೋಗ ಪತ್ತೆ"
+
+#: templates/index.html
+msgid "Select Crop"
+msgstr "ಬೆಳೆ ಆಯ್ಕೆ"
+
+#: templates/index.html
+msgid "Organic Advisory"
+msgstr "ಸಾವಯವ ಸಲಹೆ"
+
+#: templates/index.html
+msgid "AI Leaf Disease Diagnostics & Organic Field Advisory"
+msgstr "ಎಐ ಎಲೆ ರೋಗ ಪತ್ತೆ ಮತ್ತು ಸಾವಯವ ಕೃಷಿ ಸಲಹೆ"
+
+#: templates/index.html
+msgid "Upload a close-up leaf photo. CLIP ViT-B/32 validates crop foliage before MobileNetV2 predicts across 16 PlantVillage classes."
+msgstr "ಎಲೆಯ ಹತ್ತಿರದ ಫೋಟೋವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ. CLIP ViT-B/32 ಎಲೆಯನ್ನು ದೃಢೀಕರಿಸಿದ ನಂತರ MobileNetV2 16 PlantVillage ವರ್ಗಗಳಲ್ಲಿ ರೋಗವನ್ನು ಪತ್ತೆಹಚ್ಚುತ್ತದೆ."
+
+#: templates/index.html
+msgid "1. Select Crop Type"
+msgstr "1. ಬೆಳೆಯ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+
+#: templates/index.html
+msgid "Optional context filter"
+msgstr "ಐಚ್ಛಿಕ ಬೆಳೆ ಫಿಲ್ಟರ್"
+
+#: templates/index.html
+msgid "Crop selector"
+msgstr "ಬೆಳೆ ಆಯ್ಕೆದಾರ"
+
+#: templates/index.html
+msgid "classes"
+msgstr "ವರ್ಗಗಳು"
+
+#: templates/index.html
+msgid "2. Upload Leaf Specimen"
+msgstr "2. ಎಲೆಯ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ"
+
+#: templates/index.html
+msgid "JPG, PNG or WEBP · Max 10 MB"
+msgstr "JPG, PNG ಅಥವಾ WEBP · ಗರಿಷ್ಠ 10 MB"
+
+#: templates/index.html
+msgid "Upload leaf image"
+msgstr "ಎಲೆಯ ಚಿತ್ರ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ"
+
+#: templates/index.html
+msgid "Drag and drop a leaf photo here"
+msgstr "ಎಲೆಯ ಫೋಟೋವನ್ನು ಇಲ್ಲಿಗೆ ಎಳೆದು ಬಿಡಿ"
+
+#: templates/index.html
+msgid "or click to browse from your device"
+msgstr "ಅಥವಾ ನಿಮ್ಮ ಸಾಧನದಿಂದ ಆಯ್ಕೆ ಮಾಡಲು ಕ್ಲಿಕ್ ಮಾಡಿ"
+
+#: templates/index.html
+msgid "Selected leaf preview"
+msgstr "ಆಯ್ಕೆಮಾಡಿದ ಎಲೆಯ ಮುನ್ನೋಟ"
+
+#: templates/index.html
+msgid "Remove"
+msgstr "ತೆಗೆದುಹಾಕಿ"
+
+#: templates/index.html
+msgid "Analyze Leaf"
+msgstr "ಎಲೆಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ"
+
+#: templates/index.html
+msgid "Diagnostic & Organic Advisory Report"
+msgstr "ರೋಗ ಪತ್ತೆ ಮತ್ತು ಸಾವಯವ ಚಿಕಿತ್ಸಾ ವರದಿ"
+
+#: templates/index.html
+msgid "Select a crop and upload a leaf image to run the two-stage inspection pipeline."
+msgstr "ಎರಡು-ಹಂತದ ತಪಾಸಣೆ ನಡೆಸಲು ಬೆಳೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ಎಲೆಯ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+
+#: templates/index.html
+msgid "Stage 1 · CLIP ViT-B/32 Gatekeeper"
+msgstr "ಹಂತ 1 · CLIP ViT-B/32 ಗೇಟ್‌ಕೀಪರ್"
+
+#: templates/index.html
+msgid "Rejects human faces, vehicles, or non-crop photos with HTTP 422."
+msgstr "ಮನುಷ್ಯರ ಮುಖ, ವಾಹನಗಳು ಅಥವಾ ಬೆಳೆಯಲ್ಲದ ಚಿತ್ರಗಳನ್ನು HTTP 422 ದೋಷದೊಂದಿಗೆ ತಿರಸ್ಕರಿಸುತ್ತದೆ."
+
+#: templates/index.html
+msgid "Stage 2 · MobileNetV2 Classifier"
+msgstr "ಹಂತ 2 · MobileNetV2 ವರ್ಗೀಕರಣ"
+
+#: templates/index.html
+msgid "Predicts healthy or diseased state across 16 PlantVillage classes."
+msgstr "16 PlantVillage ವರ್ಗಗಳಲ್ಲಿ ಆರೋಗ್ಯಕರ ಅಥವಾ ರೋಗಪೀಡಿತ ಸ್ಥಿತಿಯನ್ನು ಪತ್ತೆಹಚ್ಚುತ್ತದೆ."
+
+#: templates/index.html
+msgid "Stage 3 · Organic Treatment Mapping"
+msgstr "ಹಂತ 3 · ಸಾವಯವ ಚಿಕಿತ್ಸಾ ಮಾರ್ಗದರ್ಶಿ"
+
+#: templates/index.html
+msgid "Provides dosage-level organic sprays and field prevention steps."
+msgstr "ಪ್ರಮಾಣಬದ್ಧ ಸಾವಯವ ಸಿಂಪಡಣೆ ಮತ್ತು ಹೊಲದ ತಡೆಗಟ್ಟುವ ಕ್ರಮಗಳನ್ನು ನೀಡುತ್ತದೆ."
+
+#: templates/index.html
+msgid "Inspecting leaf specimen..."
+msgstr "ಎಲೆಯ ಮಾದರಿಯನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ..."
+
+#: templates/index.html
+msgid "Running CLIP foliage check and MobileNetV2 disease inference."
+msgstr "CLIP ಎಲೆ ಪರಿಶೀಲನೆ ಮತ್ತು MobileNetV2 ರೋಗ ಪತ್ತೆ ನಡೆಯುತ್ತಿದೆ."
+
+#: templates/index.html
+msgid "Image Rejected by Gatekeeper"
+msgstr "ಗೇಟ್‌ಕೀಪರ್‌ನಿಂದ ಚಿತ್ರ ತಿರಸ್ಕರಿಸಲ್ಪಟ್ಟಿದೆ"
+
+#: templates/index.html
+msgid "Confidence"
+msgstr "ನಿಖರತೆ"
+
+#: templates/index.html
+msgid "Observed Symptoms"
+msgstr "ಕಂಡುಬಂದ ರೋಗ ಲಕ್ಷಣಗಳು"
+
+#: templates/index.html
+msgid "Organic Treatments & Dosage"
+msgstr "ಸಾವಯವ ಚಿಕಿತ್ಸೆ ಮತ್ತು ಪ್ರಮಾಣ"
+
+#: templates/index.html
+msgid "Prevention Methods"
+msgstr "ತಡೆಗಟ್ಟುವ ವಿಧಾನಗಳು"
+
+#: templates/index.html
+msgid "Top-3 Class Probabilities"
+msgstr "ಅಗ್ರ-3 ರೋಗ ಸಾಧ್ಯತೆಗಳು"
+
+#: templates/index.html
+msgid "Analyzing..."
+msgstr "ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ..."
+
+#: templates/index.html
+msgid "Healthy"
+msgstr "ಆರೋಗ್ಯಕರ"
+
+#: templates/index.html
+msgid "Severity"
+msgstr "ತೀವ್ರತೆ"
+
+#: templates/index.html
+msgid "CLIP Leaf Score"
+msgstr "CLIP ಎಲೆ ಅಂಕ"
+
+#: templates/index.html
+msgid "Detected non-crop category"
+msgstr "ಪತ್ತೆಯಾದ ಬೆಳೆಯಲ್ಲದ ವರ್ಗ"

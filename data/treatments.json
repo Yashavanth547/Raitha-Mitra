@@ -1,0 +1,620 @@
+{
+    "Pepper__bell___Bacterial_spot":  {
+                                          "crop_id":  "pepper",
+                                          "crop_en":  "Bell Pepper",
+                                          "crop_kn":  "ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ",
+                                          "disease_en":  "Bell Pepper Bacterial Spot",
+                                          "disease_kn":  "ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+                                          "pathogen":  "Xanthomonas campestris pv. vesicatoria (Bacteria)",
+                                          "severity":  "High",
+                                          "is_healthy":  false,
+                                          "summary_en":  "Small water-soaked spots on leaves turn dark brown with yellow halos, leading to severe leaf yellowing and premature defoliation.",
+                                          "summary_kn":  "ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ನೀರಿನಂಶದ ಚುಕ್ಕೆಗಳು ಕಾಣಿಸಿಕೊಂಡು ಹಳದಿ ಅಂಚಿನೊಂದಿಗೆ ಗಾಢ ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಎಲೆಗಳು ಉದುರುತ್ತವೆ.",
+                                          "symptoms_en":  [
+                                                              "Small water-soaked circular lesions on lower leaf surfaces",
+                                                              "Dark brown to black necrotic spots surrounded by yellow halos",
+                                                              "Raised, scabby, wart-like spots on developing bell pepper fruits"
+                                                          ],
+                                          "symptoms_kn":  [
+                                                              "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಸಣ್ಣ ನೀರಿನಂಶದ ವೃತ್ತಾಕಾರದ ಕಲೆಗಳು",
+                                                              "ಹಳದಿ ಅಂಚುಗಳಿಂದ ಸುತ್ತುವರಿದ ಗಾಢ ಕಂದು ಅಥವಾ ಕಪ್ಪು ಕಲೆಗಳು",
+                                                              "ಕಾಯಿಗಳ ಮೇಲೆ ಉಬ್ಬಿದ ಒರಟಾದ ಗಾಯದ ಚುಕ್ಕೆಗಳು"
+                                                          ],
+                                          "organic_treatments_en":  [
+                                                                        "Spray Copper Oxychloride 50% WP (2.5 g/L water) or 1% Bordeaux mixture at 10-day intervals during humid weather.",
+                                                                        "Apply Pseudomonas fluorescens bio-bactericide (10 g/L) mixed with 1 ml natural sticker in the early morning.",
+                                                                        "Foliar spray of fermented sour buttermilk (100 ml/L) with 2 g/L turmeric powder to suppress bacterial multiplication."
+                                                                    ],
+                                          "organic_treatments_kn":  [
+                                                                        "ತೇವಾಂಶ ಹೆಚ್ಚಿರುವಾಗ 10 ದಿನಗಳ ಅಂತರದಲ್ಲಿ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 2.5 ಗ್ರಾಂ ಕಾಪರ್ ಆಕ್ಸಿಕ್ಲೋರೈಡ್ ಅಥವಾ 1% ಬೋರ್ಡೋ ದ್ರಾವಣ ಸಿಂಪಡಿಸಿ.",
+                                                                        "ಬೆಳಗಿನ ವೇಳೆ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 10 ಗ್ರಾಂ ಸ್ಯೂಡೋಮೊನಾಸ್ ಫ್ಲೋರೊಸೆನ್ಸ್ ಜೈವಿಕ ದ್ರಾವಣವನ್ನು ಸಿಂಪಡಿಸಿ.",
+                                                                        "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಹರಡುವಿಕೆ ತಡೆಯಲು 100 ಮಿ.ಲೀ ಹುಳಿ ಮಜ್ಜಿಗೆ ಮತ್ತು 2 ಗ್ರಾಂ ಅರಿಶಿನ ಪುಡಿಯನ್ನು 1 ಲೀಟರ್ ನೀರಿನಲ್ಲಿ ಬೆರೆಸಿ ಸಿಂಪಡಿಸಿ."
+                                                                    ],
+                                          "prevention_en":  [
+                                                                "Treat seeds with hot water (50°C for 25 minutes) or Pseudomonas fluorescens (10 g/kg seed) before sowing.",
+                                                                "Avoid overhead sprinkler irrigation; use drip irrigation to keep foliage dry.",
+                                                                "Practice a 2-year crop rotation away from solanaceous crops like tomato, potato, and chili."
+                                                            ],
+                                          "prevention_kn":  [
+                                                                "ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಬೀಜಗಳನ್ನು ಸ್ಯೂಡೋಮೊನಾಸ್ ಫ್ಲೋರೊಸೆನ್ಸ್ (ಪ್ರತಿ ಕೆ.ಜಿ ಬೀಜಕ್ಕೆ 10 ಗ್ರಾಂ) ನಿಂದ ಬೀಜೋಪಚಾರ ಮಾಡಿ.",
+                                                                "ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಬೀಳದಂತೆ ತುಂತುರು ನೀರಾವರಿ ಬದಲಿಗೆ ಹನಿ ನೀರಾವರಿ ಬಳಸಿ.",
+                                                                "ಟೊಮೆಟೊ, ಆಲೂಗಡ್ಡೆ ಮತ್ತು ಮೆಣಸಿನಕಾಯಿ ಬೆಳೆಗಳೊಂದಿಗೆ ಕನಿಷ್ಠ 2 ವರ್ಷಗಳ ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+                                                            ]
+                                      },
+    "Pepper__bell___healthy":  {
+                                   "crop_id":  "pepper",
+                                   "crop_en":  "Bell Pepper",
+                                   "crop_kn":  "ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ",
+                                   "disease_en":  "Healthy Bell Pepper Leaf",
+                                   "disease_kn":  "ಆರೋಗ್ಯಕರ ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ ಎಲೆ",
+                                   "pathogen":  "None (Healthy)",
+                                   "severity":  "None",
+                                   "is_healthy":  true,
+                                   "summary_en":  "Foliage displays glossy, deep green leaves with smooth margins and vigorous vegetative growth free of pests or lesions.",
+                                   "summary_kn":  "ಎಲೆಗಳು ಹೊಳಪಿನ ಗಾಢ ಹಸಿರು ಬಣ್ಣದಿಂದ ಕೂಡಿದ್ದು, ಯಾವುದೇ ಕೀಟ ಅಥವಾ ರೋಗದ ಕಲೆಗಳಿಲ್ಲದೆ ಆರೋಗ್ಯವಾಗಿವೆ.",
+                                   "symptoms_en":  [
+                                                       "Glossy dark green leaf blade with uniform pigmentation",
+                                                       "Smooth, uncurled leaf margins without chlorosis",
+                                                       "No water-soaked lesions, webbing, or fungal spots"
+                                                   ],
+                                   "symptoms_kn":  [
+                                                       "ಸಮನಾದ ಹಸಿರು ಬಣ್ಣದ ಹೊಳಪುಳ್ಳ ಎಲೆಗಳು",
+                                                       "ಹಳದಿ ಬಣ್ಣವಿಲ್ಲದ ನಯವಾದ ಎಲೆಯ ಅಂಚುಗಳು",
+                                                       "ಯಾವುದೇ ಕಲೆಗಳು, ಬಲೆ ಅಥವಾ ಶಿಲೀಂಧ್ರದ ಲಕ್ಷಣಗಳಿಲ್ಲ"
+                                                   ],
+                                   "organic_treatments_en":  [
+                                                                 "No curative treatment required. Apply foliar spray of Panchagavya (30 ml/L) or vermiwash (100 ml/L) every 20 days.",
+                                                                 "Spray cold-pressed Neem Oil 1500 PPM (3 ml/L) once every 3 weeks as a preventive measure against sap-sucking pests."
+                                                             ],
+                                   "organic_treatments_kn":  [
+                                                                 "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ. ಪ್ರತಿ 20 ದಿನಗಳಿಗೊಮ್ಮೆ ಪಂಚಗವ್ಯ (30 ಮಿ.ಲೀ/ಲೀ) ಅಥವಾ ಎರೆಜಲ (100 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+                                                                 "ರಸ ಹೀರುವ ಕೀಟಗಳ ತಡೆಗೆ ಮುಂಜಾಗ್ರತೆಯಾಗಿ 3 ವಾರಕ್ಕೊಮ್ಮೆ 3 ಮಿ.ಲೀ/ಲೀ ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ."
+                                                             ],
+                                   "prevention_en":  [
+                                                         "Enrich soil with Trichoderma viride enriched farmyard manure before transplanting.",
+                                                         "Maintain proper plant spacing (45 x 45 cm) for optimal airflow and sunlight."
+                                                     ],
+                                   "prevention_kn":  [
+                                                         "ಸಸಿ ನಾಟಿ ಮಾಡುವ ಮುನ್ನ ಮಣ್ಣಿಗೆ ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ ಮಿಶ್ರಿತ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ ಸೇರಿಸಿ.",
+                                                         "ಗಾಳಿ ಮತ್ತು ಬೆಳಕು ಸರಾಗವಾಗಿ ಆಡುವಂತೆ ಗಿಡಗಳ ನಡುವೆ ಸೂಕ್ತ ಅಂತರ (45 x 45 ಸೆಂ.ಮೀ) ಕಾಯ್ದುಕೊಳ್ಳಿ."
+                                                     ]
+                               },
+    "Potato___Early_blight":  {
+                                  "crop_id":  "potato",
+                                  "crop_en":  "Potato",
+                                  "crop_kn":  "ಆಲೂಗಡ್ಡೆ",
+                                  "disease_en":  "Potato Early Blight",
+                                  "disease_kn":  "ಆಲೂಗಡ್ಡೆ ಮುಂಗಾರು ಅಂಗಮಾರಿ ರೋಗ",
+                                  "pathogen":  "Alternaria solani (Fungus)",
+                                  "severity":  "Moderate",
+                                  "is_healthy":  false,
+                                  "summary_en":  "Dark brown circular spots with characteristic concentric target-board rings appear first on older lower leaves.",
+                                  "summary_kn":  "ಮೊದಲು ಕೆಳಗಿನ ಹಳೆಯ ಎಲೆಗಳ ಮೇಲೆ ಉಂಗುರದಂತಹ ವೃತ್ತಾಕಾರದ ಕಂದು ಕಲೆಗಳು ಕಾಣಿಸಿಕೊಂಡು ಎಲೆಗಳು ಒಣಗುತ್ತವೆ.",
+                                  "symptoms_en":  [
+                                                      "Dark brown lesions with concentric rings resembling a bullseye target",
+                                                      "Yellowing of leaf tissue surrounding the brown spots",
+                                                      "Older lower leaves wither, dry up, and cling to the stem"
+                                                  ],
+                                  "symptoms_kn":  [
+                                                      "ಗುರಿ ಹಲಗೆಯ (ಟಾರ್ಗೆಟ್) ಆಕಾರದ ವೃತ್ತಾಕಾರದ ಕಂದು ಕಲೆಗಳು",
+                                                      "ಕಂದು ಕಲೆಗಳ ಸುತ್ತಲೂ ಎಲೆ ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು",
+                                                      "ಕೆಳಗಿನ ಹಳೆಯ ಎಲೆಗಳು ಒಣಗಿ ಕಾಂಡಕ್ಕೆ ಅಂಟಿಕೊಂಡಿರುವುದು"
+                                                  ],
+                                  "organic_treatments_en":  [
+                                                                "Spray Trichoderma viride (5 g/L) or Bacillus subtilis bio-fungicide (5 ml/L) at initial symptom appearance.",
+                                                                "Apply potassium bicarbonate (5 g/L) or wettable sulfur (2.5 g/L) at 10-day intervals.",
+                                                                "Spray Neem Seed Kernel Extract (NSKE 5%) mixed with 1 ml/L soap emulsifier to halt spore spread."
+                                                            ],
+                                  "organic_treatments_kn":  [
+                                                                "ರೋಗದ ಆರಂಭಿಕ ಲಕ್ಷಣ ಕಂಡ ತಕ್ಷಣ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 5 ಗ್ರಾಂ ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ ಅಥವಾ ಬ್ಯಾಸಿಲಸ್ ಸಬ್ಟಿಲಿಸ್ ಸಿಂಪಡಿಸಿ.",
+                                                                "10 ದಿನಗಳ ಅಂತರದಲ್ಲಿ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 5 ಗ್ರಾಂ ಪೊಟ್ಯಾಸಿಯಂ ಬೈಕಾರ್ಬನೇಟ್ ಅಥವಾ 2.5 ಗ್ರಾಂ ಗಂಧಕ ಸಿಂಪಡಿಸಿ.",
+                                                                "ಶಿಲೀಂಧ್ರ ಬೀಜಕಗಳ ಹರಡುವಿಕೆ ತಡೆಯಲು 5% ಬೇವಿನ ಬೀಜದ ಕಷಾಯ (NSKE) ಸಿಂಪಡಿಸಿ."
+                                                            ],
+                                  "prevention_en":  [
+                                                        "Use certified disease-free seed tubers and treat with Trichoderma viride (10 g/kg) prior to planting.",
+                                                        "Ensure adequate potassium and organic matter in soil to prevent early plant stress.",
+                                                        "Destroy infected crop debris after harvest; do not leave cull potatoes in the field."
+                                                    ],
+                                  "prevention_kn":  [
+                                                        "ರೋಗಮುಕ್ತ ಬಿತ್ತನೆ ಆಲೂಗಡ್ಡೆ ಬಳಸಿ ಮತ್ತು ನಾಟಿಗೆ ಮುನ್ನ ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ (10 ಗ್ರಾಂ/ಕೆ.ಜಿ) ಲೇಪಿಸಿ.",
+                                                        "ಮಣ್ಣಿನಲ್ಲಿ ಸಾಕಷ್ಟು ಪೊಟ್ಯಾಶ್ ಮತ್ತು ಸಾವಯವ ಗೊಬ್ಬರ ಒದಗಿಸಿ ಗಿಡಗಳಿಗೆ ಶಕ್ತಿ ನೀಡಿ.",
+                                                        "ಕೊಯ್ಲಿನ ನಂತರ ರೋಗಗ್ರಸ್ತ ಎಲೆ ಮತ್ತು ಗಡ್ಡೆಗಳನ್ನು ಹೊಲದಿಂದ ತೆಗೆದು ನಾಶಪಡಿಸಿ."
+                                                    ]
+                              },
+    "Potato___Late_blight":  {
+                                 "crop_id":  "potato",
+                                 "crop_en":  "Potato",
+                                 "crop_kn":  "ಆಲೂಗಡ್ಡೆ",
+                                 "disease_en":  "Potato Late Blight",
+                                 "disease_kn":  "ಆಲೂಗಡ್ಡೆ ಹಿಂಗಾರು ಅಂಗಮಾರಿ ರೋಗ",
+                                 "pathogen":  "Phytophthora infestans (Oomycete)",
+                                 "severity":  "High",
+                                 "is_healthy":  false,
+                                 "summary_en":  "Rapidly expanding water-soaked dark blotches with white cottony mold on leaf undersides can destroy entire fields within days.",
+                                 "summary_kn":  "ಎಲೆಗಳ ಮೇಲೆ ವೇಗವಾಗಿ ಹರಡುವ ಕಪ್ಪು ನೀರಿನಂಶದ ಕಲೆಗಳು ಮತ್ತು ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಬೂಷ್ಟು ಕಾಣಿಸಿಕೊಂಡು ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಬೆಳೆ ನಾಶವಾಗುತ್ತದೆ.",
+                                 "symptoms_en":  [
+                                                     "Irregular pale-green to dark brown water-soaked blotches on leaf tips and margins",
+                                                     "White downy mildew-like fungal growth on the underside of leaves in humid mornings",
+                                                     "Blackened stems and firm reddish-brown dry rot inside potato tubers"
+                                                 ],
+                                 "symptoms_kn":  [
+                                                     "ಎಲೆಯ ತುದಿ ಮತ್ತು ಅಂಚುಗಳಲ್ಲಿ ವೇಗವಾಗಿ ಹರಡುವ ಕಂದು-ಕಪ್ಪು ನೀರಿನಂಶದ ಕಲೆಗಳು",
+                                                     "ತೇವಾಂಶವಿರುವ ಬೆಳಗಿನ ವೇಳೆ ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಬೂಷ್ಟು ಬೆಳವಣಿಗೆ",
+                                                     "ಕಾಂಡಗಳು ಕಪ್ಪಾಗುವುದು ಮತ್ತು ಆಲೂಗಡ್ಡೆ ಒಳಭಾಗದಲ್ಲಿ ಕೆಂಪು-ಕಂದು ಕೊಳೆ"
+                                                 ],
+                                 "organic_treatments_en":  [
+                                                               "Immediately spray 1% Bordeaux mixture (10 g copper sulfate + 10 g quicklime in 1 L water) or Copper Oxychloride (3 g/L).",
+                                                               "Remove and burn severely infected plants immediately to prevent airborne spore spread.",
+                                                               "Follow up 7 days later with Pseudomonas fluorescens (10 g/L) foliar spray."
+                                                           ],
+                                 "organic_treatments_kn":  [
+                                                               "ತಕ್ಷಣವೇ 1% ಬೋರ್ಡೋ ದ್ರಾವಣ (1 ಲೀ ನೀರಿಗೆ 10 ಗ್ರಾಂ ಮೈಲುತುತ್ತ + 10 ಗ್ರಾಂ ಸುಣ್ಣ) ಅಥವಾ ಕಾಪರ್ ಆಕ್ಸಿಕ್ಲೋರೈಡ್ (3 ಗ್ರಾಂ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+                                                               "ರೋಗ ತೀವ್ರವಾಗಿರುವ ಗಿಡಗಳನ್ನು ತಕ್ಷಣ ಕಿತ್ತು ಸುಟ್ಟುಹಾಕಿ.",
+                                                               "7 ದಿನಗಳ ನಂತರ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 10 ಗ್ರಾಂ ಸ್ಯೂಡೋಮೊನಾಸ್ ಫ್ಲೋರೊಸೆನ್ಸ್ ಸಿಂಪಡಿಸಿ."
+                                                           ],
+                                 "prevention_en":  [
+                                                       "Hill up soil high around potato stems to protect developing tubers from spores washing down.",
+                                                       "Avoid evening overhead irrigation during cool, cloudy, or foggy weather.",
+                                                       "Plant resistant varieties and destroy all volunteer potato plants."
+                                                   ],
+                                 "prevention_kn":  [
+                                                       "ಮಳೆಯ ನೀರಿನೊಂದಿಗೆ ರೋಗಾಣು ಗಡ್ಡೆಗಳಿಗೆ ತಲುಪದಂತೆ ಗಿಡಗಳ ಬುಡಕ್ಕೆ ಎತ್ತರವಾಗಿ ಮಣ್ಣು ಏರಿಸಿ.",
+                                                       "ಮೋಡ ಕವಿದ ಅಥವಾ ತಂಪಾದ ವಾತಾವರಣದಲ್ಲಿ ಸಂಜೆ ವೇಳೆ ನೀರು ಹಾಯಿಸುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+                                                       "ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬೆಳೆಯಿರಿ ಮತ್ತು ಹೊಲದಲ್ಲಿ ಉಳಿದ ಹಳೆಯ ಗಿಡಗಳನ್ನು ನಾಶಪಡಿಸಿ."
+                                                   ]
+                             },
+    "Potato___healthy":  {
+                             "crop_id":  "potato",
+                             "crop_en":  "Potato",
+                             "crop_kn":  "ಆಲೂಗಡ್ಡೆ",
+                             "disease_en":  "Healthy Potato Leaf",
+                             "disease_kn":  "ಆರೋಗ್ಯಕರ ಆಲೂಗಡ್ಡೆ ಎಲೆ",
+                             "pathogen":  "None (Healthy)",
+                             "severity":  "None",
+                             "is_healthy":  true,
+                             "summary_en":  "Compound leaves are lush green, turgid, and free from concentric spots, water-soaked lesions, or yellowing.",
+                             "summary_kn":  "ಎಲೆಗಳು ಗಾಢ ಹಸಿರು ಬಣ್ಣದಿಂದ ಕೂಡಿದ್ದು, ಯಾವುದೇ ಅಂಗಮಾರಿ ಕಲೆಗಳು ಅಥವಾ ಹಳದಿ ಬಣ್ಣವಿಲ್ಲದೆ ಆರೋಗ್ಯವಾಗಿವೆ.",
+                             "symptoms_en":  [
+                                                 "Lush, uniform medium-to-dark green compound leaflets",
+                                                 "Firm upright stems with no dark streaks",
+                                                 "Zero necrotic rings or white undersides"
+                                             ],
+                             "symptoms_kn":  [
+                                                 "ಸಮನಾದ ಗಾಢ ಹಸಿರು ಬಣ್ಣದ ಎಲೆಗಳು",
+                                                 "ಕಪ್ಪು ಗೆರೆಗಳಿಲ್ಲದ ದೃಢವಾದ ಕಾಂಡಗಳು",
+                                                 "ಯಾವುದೇ ಒಣಗಿದ ಉಂಗುರಗಳು ಅಥವಾ ಬಿಳಿ ಬೂಷ್ಟು ಇಲ್ಲ"
+                                             ],
+                             "organic_treatments_en":  [
+                                                           "No curative treatment required. Apply Panchagavya (30 ml/L) or Jeevamrutha foliar spray every 15 days for higher fruit set.",
+                                                           "Preventive Neem Oil (3 ml/L) spray every 20 days keeps whiteflies and leaf miners away."
+                                                       ],
+                             "organic_treatments_kn":  [
+                                                           "ಯಾವುದೇ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ. ಹೆಚ್ಚಿನ ಹೂವು ಮತ್ತು ಕಾಯಿ ಕಟ್ಟಲು 15 ದಿನಕ್ಕೊಮ್ಮೆ ಪಂಚಗವ್ಯ (30 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+                                                           "ಬಿಳಿ ನೊಣ ಮತ್ತು ಎಲೆ ಸುರಂಗ ಹುಳುಗಳನ್ನು ತಡೆಯಲು 20 ದಿನಕ್ಕೊಮ್ಮೆ ಬೇವಿನ ಎಣ್ಣೆ (3 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ."
+                                                       ],
+                             "prevention_en":  [
+                                                   "Maintain drip irrigation schedule and mulched beds to stabilize soil moisture.",
+                                                   "Install yellow sticky traps (10 per acre) for early whitefly monitoring."
+                                               ],
+                             "prevention_kn":  [
+                                                   "ಮಣ್ಣಿನ ತೇವಾಂಶ ಸಮತೋಲನಕ್ಕಾಗಿ ಹನಿ ನೀರಾವರಿ ಮತ್ತು ಮಲ್ಚಿಂಗ್ ಮುಂದುವರಿಸಿ.",
+                                                   "ಕೀಟಗಳ ಮೇಲ್ವಿಚಾರಣೆಗಾಗಿ ಎಕರೆಗೆ 10 ಹಳದಿ ಅಂಟು ಬಲೆಗಳನ್ನು (Yellow sticky traps) ಅಳವಡಿಸಿ."
+                                               ]
+                         },
+    "Tomato_Bacterial_spot":  {
+                                  "crop_id":  "tomato",
+                                  "crop_en":  "Tomato",
+                                  "crop_kn":  "ಟೊಮೆಟೊ",
+                                  "disease_en":  "Tomato Bacterial Spot",
+                                  "disease_kn":  "ಟೊಮೆಟೊ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+                                  "pathogen":  "Xanthomonas perforans / X. vesicatoria (Bacteria)",
+                                  "severity":  "High",
+                                  "is_healthy":  false,
+                                  "summary_en":  "Greasy dark brown spots with yellow halos appear on leaves and stems, accompanied by raised scabby spots on green fruit.",
+                                  "summary_kn":  "ಎಲೆ ಮತ್ತು ಕಾಂಡಗಳ ಮೇಲೆ ಹಳದಿ ಅಂಚಿನ ಕಪ್ಪು-ಕಂದು ಚುಕ್ಕೆಗಳು ಹಾಗೂ ಕಾಯಿಗಳ ಮೇಲೆ ಒರಟಾದ ಗಾಯದ ಕಲೆಗಳು ಕಾಣಿಸುತ್ತವೆ.",
+                                  "symptoms_en":  [
+                                                      "Small water-soaked dark spots on leaves with yellow halos",
+                                                      "Lesions coalesce causing leaves to scorch and drop",
+                                                      "Raised black scabs with white halos on green tomato fruits"
+                                                  ],
+                                  "symptoms_kn":  [
+                                                      "ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ನೀರಿನಂಶದ ಕಪ್ಪು ಚುಕ್ಕೆಗಳು ಮತ್ತು ಸುತ್ತಲೂ ಹಳದಿ ಅಂಚು",
+                                                      "ಕಲೆಗಳು ಸೇರಿ ಎಲೆಗಳು ಒಣಗಿ ಉದುರುವುದು",
+                                                      "ಹಸಿರು ಟೊಮೆಟೊ ಕಾಯಿಗಳ ಮೇಲೆ ಉಬ್ಬಿದ ಕಪ್ಪು ಕಲೆಗಳು"
+                                                  ],
+                                  "organic_treatments_en":  [
+                                                                "Spray Copper Oxychloride 50% WP (2.5 g/L) or 1% Bordeaux mixture every 10 days.",
+                                                                "Apply Pseudomonas fluorescens (10 g/L) foliar spray in early morning.",
+                                                                "Spray fermented buttermilk (100 ml/L) + turmeric powder (2 g/L)."
+                                                            ],
+                                  "organic_treatments_kn":  [
+                                                                "10 ದಿನಗಳ ಅಂತರದಲ್ಲಿ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 2.5 ಗ್ರಾಂ ಕಾಪರ್ ಆಕ್ಸಿಕ್ಲೋರೈಡ್ ಅಥವಾ 1% ಬೋರ್ಡೋ ದ್ರಾವಣ ಸಿಂಪಡಿಸಿ.",
+                                                                "ಬೆಳಗಿನ ವೇಳೆ 10 ಗ್ರಾಂ/ಲೀ ಸ್ಯೂಡೋಮೊನಾಸ್ ಫ್ಲೋರೊಸೆನ್ಸ್ ಸಿಂಪಡಿಸಿ.",
+                                                                "100 ಮಿ.ಲೀ ಹುಳಿ ಮಜ್ಜಿಗೆ ಮತ್ತು 2 ಗ್ರಾಂ ಅರಿಶಿನ ಪುಡಿಯನ್ನು 1 ಲೀ ನೀರಿಗೆ ಬೆರೆಸಿ ಸಿಂಪಡಿಸಿ."
+                                                            ],
+                                  "prevention_en":  [
+                                                        "Treat seeds with Pseudomonas fluorescens (10 g/kg).",
+                                                        "Stake and prune tomato plants for better airflow.",
+                                                        "Avoid working in the field when leaves are wet."
+                                                    ],
+                                  "prevention_kn":  [
+                                                        "ಬೀಜಗಳನ್ನು ಸ್ಯೂಡೋಮೊನಾಸ್ ನಿಂದ ಬೀಜೋಪಚಾರ ಮಾಡಿ.",
+                                                        "ಗಿಡಗಳಿಗೆ ಆಧಾರ ನೀಡಿ ಗಾಳಿಯಾಡುವಂತೆ ಮಾಡಿ.",
+                                                        "ಎಲೆಗಳು ಒದ್ದೆಯಾಗಿರುವಾಗ ತೋಟದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಡಿ."
+                                                    ]
+                              },
+    "Tomato_Early_blight":  {
+                                "crop_id":  "tomato",
+                                "crop_en":  "Tomato",
+                                "crop_kn":  "ಟೊಮೆಟೊ",
+                                "disease_en":  "Tomato Early Blight",
+                                "disease_kn":  "ಟೊಮೆಟೊ ಮುಂಗಾರು ಅಂಗಮಾರಿ ರೋಗ",
+                                "pathogen":  "Alternaria solani (Fungus)",
+                                "severity":  "Moderate",
+                                "is_healthy":  false,
+                                "summary_en":  "Concentric bullseye-patterned brown lesions start on the oldest bottom leaves and progress upward.",
+                                "summary_kn":  "ಮೊದಲು ಕೆಳಗಿನ ಹಳೆಯ ಎಲೆಗಳ ಮೇಲೆ ಉಂಗುರದಂತಹ ಕಂದು ಕಲೆಗಳು ಕಾಣಿಸಿಕೊಂಡು ಮೇಲಕ್ಕೆ ಹರಡುತ್ತವೆ.",
+                                "symptoms_en":  [
+                                                    "Dark brown circular spots with concentric target rings on lower leaves",
+                                                    "Surrounding leaf tissue turns yellow before dying",
+                                                    "Dark sunken lesions on stems and fruit stem-ends"
+                                                ],
+                                "symptoms_kn":  [
+                                                    "ಕೆಳಗಿನ ಎಲೆಗಳ ಮೇಲೆ ಉಂಗುರದಂತಹ ವೃತ್ತಾಕಾರದ ಕಂದು ಚುಕ್ಕೆಗಳು",
+                                                    "ಕಲೆಗಳ ಸುತ್ತಲಿನ ಎಲೆ ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಒಣಗುವುದು",
+                                                    "ಕಾಂಡ ಮತ್ತು ಕಾಯಿಯ ತೊಟ್ಟಿನ ಭಾಗದಲ್ಲಿ ಕಪ್ಪು ಕಲೆಗಳು"
+                                                ],
+                                "organic_treatments_en":  [
+                                                              "Prune and destroy infected lower leaves immediately.",
+                                                              "Spray Trichoderma viride (5 g/L) or Bacillus subtilis (5 ml/L) every 10 days.",
+                                                              "Apply wettable sulfur (2.5 g/L) or potassium bicarbonate (5 g/L)."
+                                                          ],
+                                "organic_treatments_kn":  [
+                                                              "ರೋಗಗ್ರಸ್ತ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ನಾಶಪಡಿಸಿ.",
+                                                              "ಪ್ರತಿ 10 ದಿನಕ್ಕೊಮ್ಮೆ 5 ಗ್ರಾಂ/ಲೀ ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ ಸಿಂಪಡಿಸಿ.",
+                                                              "ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 2.5 ಗ್ರಾಂ ಗಂಧಕ ಅಥವಾ 5 ಗ್ರಾಂ ಪೊಟ್ಯಾಸಿಯಂ ಬೈಕಾರ್ಬನೇಟ್ ಸಿಂಪಡಿಸಿ."
+                                                          ],
+                                "prevention_en":  [
+                                                      "Mulch around plants to stop soil spores splashing onto leaves.",
+                                                      "Irrigate at the root zone in the morning.",
+                                                      "Rotate away from tomato and potato for 2 seasons."
+                                                  ],
+                                "prevention_kn":  [
+                                                      "ಗಿಡದ ಬುಡಕ್ಕೆ ಒಣ ಹುಲ್ಲು ಅಥವಾ ಮಲ್ಚಿಂಗ್ ಹಾಕಿ.",
+                                                      "ಬೆಳಗಿನ ವೇಳೆ ಬೇರಿಗೆ ಮಾತ್ರ ನೀರು ಹಾಯಿಸಿ.",
+                                                      "2 ಹಂಗಾಮು ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ."
+                                                  ]
+                            },
+    "Tomato_Late_blight":  {
+                               "crop_id":  "tomato",
+                               "crop_en":  "Tomato",
+                               "crop_kn":  "ಟೊಮೆಟೊ",
+                               "disease_en":  "Tomato Late Blight",
+                               "disease_kn":  "ಟೊಮೆಟೊ ಹಿಂಗಾರು ಅಂಗಮಾರಿ ರೋಗ",
+                               "pathogen":  "Phytophthora infestans (Oomycete)",
+                               "severity":  "High",
+                               "is_healthy":  false,
+                               "summary_en":  "Aggressive dark water-soaked patches on leaves and stems with white fungal fuzz on undersides rapidly collapse plants.",
+                               "summary_kn":  "ಎಲೆ ಮತ್ತು ಕಾಂಡಗಳ ಮೇಲೆ ವೇಗವಾಗಿ ಹರಡುವ ಕಪ್ಪು ನೀರಿನಂಶದ ಕಲೆಗಳು ಹಾಗೂ ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಬೂಷ್ಟು ಕಾಣಿಸುತ್ತದೆ.",
+                               "symptoms_en":  [
+                                                   "Irregular dark brown water-soaked blotches on leaves",
+                                                   "White powdery mold on leaf undersides in damp weather",
+                                                   "Firm dark brown greasy blotches on fruits"
+                                               ],
+                               "symptoms_kn":  [
+                                                   "ಎಲೆಗಳ ಮೇಲೆ ದೊಡ್ಡದಾದ ಕಂದು-ಕಪ್ಪು ನೀರಿನಂಶದ ಕಲೆಗಳು",
+                                                   "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಬೂಷ್ಟು ಬೆಳವಣಿಗೆ",
+                                                   "ಕಾಯಿಗಳ ಮೇಲೆ ಗಟ್ಟಿಯಾದ ಕಂದು ಕಲೆಗಳು"
+                                               ],
+                               "organic_treatments_en":  [
+                                                             "Spray 1% Bordeaux mixture or Copper Oxychloride (3 g/L) immediately.",
+                                                             "Uproot and destroy heavily infected plants.",
+                                                             "Apply Pseudomonas fluorescens (10 g/L) 7 days later."
+                                                         ],
+                               "organic_treatments_kn":  [
+                                                             "ತಕ್ಷಣವೇ 1% ಬೋರ್ಡೋ ದ್ರಾವಣ ಅಥವಾ ಕಾಪರ್ ಆಕ್ಸಿಕ್ಲೋರೈಡ್ (3 ಗ್ರಾಂ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+                                                             "ತೀವ್ರ ಬಾಧಿತ ಗಿಡಗಳನ್ನು ಕಿತ್ತು ನಾಶಪಡಿಸಿ.",
+                                                             "7 ದಿನಗಳ ನಂತರ 10 ಗ್ರಾಂ/ಲೀ ಸ್ಯೂಡೋಮೊನಾಸ್ ಫ್ಲೋರೊಸೆನ್ಸ್ ಸಿಂಪಡಿಸಿ."
+                                                         ],
+                               "prevention_en":  [
+                                                     "Ensure wide row spacing and prune lower suckers.",
+                                                     "Avoid evening irrigation during cool, rainy periods.",
+                                                     "Remove all crop residues after harvest."
+                                                 ],
+                               "prevention_kn":  [
+                                                     "ಸಾಲುಗಳ ನಡುವೆ ಸಾಕಷ್ಟು ಅಂತರ ನೀಡಿ.",
+                                                     "ತಂಪಾದ ವಾತಾವರಣದಲ್ಲಿ ಸಂಜೆ ವೇಳೆ ನೀರು ಹಾಯಿಸಬೇಡಿ.",
+                                                     "ಕಟಾವಿನ ನಂತರ ಗಿಡದ ಅವಶೇಷಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ."
+                                                 ]
+                           },
+    "Tomato_Leaf_Mold":  {
+                             "crop_id":  "tomato",
+                             "crop_en":  "Tomato",
+                             "crop_kn":  "ಟೊಮೆಟೊ",
+                             "disease_en":  "Tomato Leaf Mold",
+                             "disease_kn":  "ಟೊಮೆಟೊ ಎಲೆ ಬೂಷ್ಟು ರೋಗ",
+                             "pathogen":  "Passalora fulva (Fungus)",
+                             "severity":  "Moderate",
+                             "is_healthy":  false,
+                             "summary_en":  "Pale yellow spots develop on upper leaf surfaces while velvety olive-green mold grows directly beneath them.",
+                             "summary_kn":  "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ತಿಳಿ ಹಳದಿ ಕಲೆಗಳು ಹಾಗೂ ಕೆಳಭಾಗದಲ್ಲಿ ಆಲಿವ್-ಹಸಿರು ಬಣ್ಣದ ಮೃದು ಬೂಷ್ಟು ಬೆಳೆಯುತ್ತದೆ.",
+                             "symptoms_en":  [
+                                                 "Pale yellow spots on upper leaf surfaces",
+                                                 "Velvety olive-green to purple mold on leaf undersides",
+                                                 "Infected leaves curl upward and drop"
+                                             ],
+                             "symptoms_kn":  [
+                                                 "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ತಿಳಿ ಹಳದಿ ಮಚ್ಚೆಗಳು",
+                                                 "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಆಲಿವ್-ಹಸಿರು ಬೂಷ್ಟು",
+                                                 "ರೋಗಗ್ರಸ್ತ ಎಲೆಗಳು ಸುರುಳಿಯಾಗಿ ಉದುರುತ್ತವೆ"
+                                             ],
+                             "organic_treatments_en":  [
+                                                           "Spray wettable sulfur (2.5 g/L) or potassium bicarbonate (5 g/L) on leaf undersides.",
+                                                           "Apply Trichoderma viride (5 g/L) every 10 days.",
+                                                           "Spray Neem Oil (3 ml/L) + 1 ml soap emulsifier."
+                                                       ],
+                             "organic_treatments_kn":  [
+                                                           "ಎಲೆಯ ಕೆಳಭಾಗಕ್ಕೆ 2.5 ಗ್ರಾಂ/ಲೀ ಗಂಧಕ ಅಥವಾ 5 ಗ್ರಾಂ/ಲೀ ಪೊಟ್ಯಾಸಿಯಂ ಬೈಕಾರ್ಬನೇಟ್ ಸಿಂಪಡಿಸಿ.",
+                                                           "ಪ್ರತಿ 10 ದಿನಕ್ಕೊಮ್ಮೆ 5 ಗ್ರಾಂ/ಲೀ ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ ಸಿಂಪಡಿಸಿ.",
+                                                           "3 ಮಿ.ಲೀ/ಲೀ ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ."
+                                                       ],
+                             "prevention_en":  [
+                                                   "Improve ventilation and keep humidity below 85%.",
+                                                   "Prune lower leaves for better airflow.",
+                                                   "Water at the root zone in the morning."
+                                               ],
+                             "prevention_kn":  [
+                                                   "ಗಾಳಿಯಾಡುವಿಕೆಯನ್ನು ಹೆಚ್ಚಿಸಿ ಮತ್ತು ತೇವಾಂಶ ಕಡಿಮೆ ಇಡಿ.",
+                                                   "ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ.",
+                                                   "ಬೆಳಗಿನ ಸಮಯದಲ್ಲಿ ಗಿಡದ ಬುಡಕ್ಕೆ ನೀರು ಹಾಯಿಸಿ."
+                                               ]
+                         },
+    "Tomato_Septoria_leaf_spot":  {
+                                      "crop_id":  "tomato",
+                                      "crop_en":  "Tomato",
+                                      "crop_kn":  "ಟೊಮೆಟೊ",
+                                      "disease_en":  "Tomato Septoria Leaf Spot",
+                                      "disease_kn":  "ಟೊಮೆಟೊ ಸೆಪ್ಟೋರಿಯಾ ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+                                      "pathogen":  "Septoria lycopersici (Fungus)",
+                                      "severity":  "Moderate",
+                                      "is_healthy":  false,
+                                      "summary_en":  "Numerous small circular spots with dark brown borders and grey centers dotted with tiny black specks cover lower leaves.",
+                                      "summary_kn":  "ಕೆಳಗಿನ ಎಲೆಗಳ ಮೇಲೆ ಗಾಢ ಕಂದು ಅಂಚು ಮತ್ತು ಬೂದು ಮಧ್ಯಭಾಗವಿರುವ ಸಣ್ಣ ಚುಕ್ಕೆಗಳು ಕಾಣಿಸಿಕೊಂಡು ಎಲೆಗಳು ಉದುರುತ್ತವೆ.",
+                                      "symptoms_en":  [
+                                                          "Small circular spots with dark margins and light grey centers",
+                                                          "Tiny black specks inside grey centers",
+                                                          "Lower leaves turn yellow and drop from bottom up"
+                                                      ],
+                                      "symptoms_kn":  [
+                                                          "ಗಾಢ ಕಂದು ಅಂಚು ಮತ್ತು ಬೂದು ಮಧ್ಯಭಾಗದ ಸಣ್ಣ ಚುಕ್ಕೆಗಳು",
+                                                          "ಚುಕ್ಕೆಗಳ ಮಧ್ಯೆ ಸಣ್ಣ ಕಪ್ಪು ಚುಕ್ಕೆಗಳು",
+                                                          "ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಕೆಳಗಿನಿಂದ ಉದುರುತ್ತವೆ"
+                                                      ],
+                                      "organic_treatments_en":  [
+                                                                    "Remove affected lower leaves immediately.",
+                                                                    "Spray Copper Oxychloride (2.5 g/L) or 1% Bordeaux mixture every 10 days.",
+                                                                    "Apply Trichoderma viride (5 g/L) between sprays."
+                                                                ],
+                                      "organic_treatments_kn":  [
+                                                                    "ಬಾಧಿತ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ತಕ್ಷಣ ಕತ್ತರಿಸಿ ನಾಶಪಡಿಸಿ.",
+                                                                    "10 ದಿನಕ್ಕೊಮ್ಮೆ 2.5 ಗ್ರಾಂ/ಲೀ ಕಾಪರ್ ಆಕ್ಸಿಕ್ಲೋರೈಡ್ ಸಿಂಪಡಿಸಿ.",
+                                                                    "ನಡುವೆ 5 ಗ್ರಾಂ/ಲೀ ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ ಸಿಂಪಡಿಸಿ."
+                                                                ],
+                                      "prevention_en":  [
+                                                            "Mulch soil with clean straw.",
+                                                            "Clear weeds around field borders.",
+                                                            "Sanitize stakes before reusing."
+                                                        ],
+                                      "prevention_kn":  [
+                                                            "ಬುಡಕ್ಕೆ ಒಣ ಹುಲ್ಲಿನ ಮಲ್ಚಿಂಗ್ ಹಾಕಿ.",
+                                                            "ಹೊಲದ ಬದುಗಳ ಕಳೆ ಸ್ವಚ್ಛಗೊಳಿಸಿ.",
+                                                            "ಆಧಾರದ ಕೋಲುಗಳನ್ನು ಶುದ್ಧೀಕರಿಸಿ ಬಳಸಿ."
+                                                        ]
+                                  },
+    "Tomato_Spider_mites_Two_spotted_spider_mite":  {
+                                                        "crop_id":  "tomato",
+                                                        "crop_en":  "Tomato",
+                                                        "crop_kn":  "ಟೊಮೆಟೊ",
+                                                        "disease_en":  "Two-Spotted Spider Mite Damage",
+                                                        "disease_kn":  "ಟೊಮೆಟೊ ಜೇಡ ನುಸಿ ಬಾಧೆ",
+                                                        "pathogen":  "Tetranychus urticae (Arachnid Pest)",
+                                                        "severity":  "Moderate",
+                                                        "is_healthy":  false,
+                                                        "summary_en":  "Tiny sap-sucking mites cause fine yellow stippling on leaves, bronze discoloration, and delicate silk webbing under leaves.",
+                                                        "summary_kn":  "ಸೂಕ್ಷ್ಮ ಜೇಡ ನುಸಿಗಳು ಎಲೆಯ ರಸ ಹೀರುವುದರಿಂದ ಸಣ್ಣ ಹಳದಿ ಚುಕ್ಕೆಗಳು ಮತ್ತು ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಬಲೆ ಕಾಣಿಸುತ್ತದೆ.",
+                                                        "symptoms_en":  [
+                                                                            "Fine yellow or white stippling on upper leaf surfaces",
+                                                                            "Leaves turn bronzed and brittle in hot dry weather",
+                                                                            "Fine silken webbing on leaf undersides"
+                                                                        ],
+                                                        "symptoms_kn":  [
+                                                                            "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಸಣ್ಣ ಹಳದಿ ಚುಕ್ಕೆಗಳು",
+                                                                            "ಒಣ ಹವೆಯಲ್ಲಿ ಎಲೆಗಳು ಕಂಚಿನ ಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು",
+                                                                            "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಸೂಕ್ಷ್ಮ ಜೇಡರ ಬಲೆ"
+                                                                        ],
+                                                        "organic_treatments_en":  [
+                                                                                      "Spray Wettable Sulfur 80% WP (3 g/L) on leaf undersides.",
+                                                                                      "Apply Neem Oil (4 ml/L) + Pongamia oil (2 ml/L) + 1 ml soap every 7 days.",
+                                                                                      "Spray strong water jet on leaf undersides early morning."
+                                                                                  ],
+                                                        "organic_treatments_kn":  [
+                                                                                      "ಎಲೆಯ ಕೆಳಭಾಗಕ್ಕೆ 3 ಗ್ರಾಂ/ಲೀ ನೀರಿನಲ್ಲಿ ಕರಗುವ ಗಂಧಕ ಸಿಂಪಡಿಸಿ.",
+                                                                                      "ಪ್ರತಿ 7 ದಿನಕ್ಕೊಮ್ಮೆ 4 ಮಿ.ಲೀ ಬೇವಿನ ಎಣ್ಣೆ + 2 ಮಿ.ಲೀ ಹೊಂಗೆ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ.",
+                                                                                      "ಬೆಳಗಿನ ವೇಳೆ ಎಲೆಯ ಕೆಳಭಾಗಕ್ಕೆ ರಭಸವಾಗಿ ನೀರು ಸಿಂಪಡಿಸಿ."
+                                                                                  ],
+                                                        "prevention_en":  [
+                                                                              "Keep plants well-irrigated during hot dry spells.",
+                                                                              "Avoid broad-spectrum insecticides that kill predatory mites.",
+                                                                              "Control dust around tomato plots."
+                                                                          ],
+                                                        "prevention_kn":  [
+                                                                              "ಬೇಸಿಗೆಯಲ್ಲಿ ನಿಯಮಿತವಾಗಿ ನೀರು ಹಾಯಿಸಿ.",
+                                                                              "ಮಿತ್ರ ಕೀಟಗಳನ್ನು ನಾಶಪಡಿಸುವ ರಾಸಾಯನಿಕಗಳನ್ನು ಬಳಸಬೇಡಿ.",
+                                                                              "ತೋಟದ ಸುತ್ತ ಧೂಳು ಏಳದಂತೆ ನೋಡಿಕೊಳ್ಳಿ."
+                                                                          ]
+                                                    },
+    "Tomato__Target_Spot":  {
+                                "crop_id":  "tomato",
+                                "crop_en":  "Tomato",
+                                "crop_kn":  "ಟೊಮೆಟೊ",
+                                "disease_en":  "Tomato Target Spot",
+                                "disease_kn":  "ಟೊಮೆಟೊ ಟಾರ್ಗೆಟ್ ಚುಕ್ಕೆ ರೋಗ",
+                                "pathogen":  "Corynespora cassiicola (Fungus)",
+                                "severity":  "Moderate",
+                                "is_healthy":  false,
+                                "summary_en":  "Brown lesions with light brown centers and prominent dark rings appear on leaves, stems, and green fruits.",
+                                "summary_kn":  "ಎಲೆ, ಕಾಂಡ ಮತ್ತು ಕಾಯಿಗಳ ಮೇಲೆ ತಿಳಿ ಕಂದು ಮಧ್ಯಭಾಗ ಮತ್ತು ಗಾಢ ಉಂಗುರದ ಕಲೆಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ.",
+                                "symptoms_en":  [
+                                                    "Brown lesions with concentric rings and yellow halos",
+                                                    "Light brown centers surrounded by dark margins",
+                                                    "Sunken brown craters on developing fruits"
+                                                ],
+                                "symptoms_kn":  [
+                                                    "ಉಂಗುರದಂತಹ ಕಂದು ಕಲೆಗಳು ಮತ್ತು ಹಳದಿ ಅಂಚು",
+                                                    "ತಿಳಿ ಕಂದು ಮಧ್ಯಭಾಗ ಮತ್ತು ಗಾಢ ಅಂಚು",
+                                                    "ಕಾಯಿಗಳ ಮೇಲೆ ಗುಳಿ ಬಿದ್ದ ಕಂದು ಕಲೆಗಳು"
+                                                ],
+                                "organic_treatments_en":  [
+                                                              "Spray Trichoderma viride (5 g/L) or Bacillus subtilis (5 ml/L) every 10 days.",
+                                                              "Apply potassium bicarbonate (5 g/L) or wettable sulfur (2.5 g/L).",
+                                                              "Spray Neem Seed Kernel Extract (NSKE 5%)."
+                                                          ],
+                                "organic_treatments_kn":  [
+                                                              "ಪ್ರತಿ 10 ದಿನಕ್ಕೊಮ್ಮೆ 5 ಗ್ರಾಂ/ಲೀ ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ ಸಿಂಪಡಿಸಿ.",
+                                                              "5 ಗ್ರಾಂ/ಲೀ ಪೊಟ್ಯಾಸಿಯಂ ಬೈಕಾರ್ಬನೇಟ್ ಅಥವಾ 2.5 ಗ್ರಾಂ/ಲೀ ಗಂಧಕ ಸಿಂಪಡಿಸಿ.",
+                                                              "5% ಬೇವಿನ ಬೀಜದ ಕಷಾಯ (NSKE) ಸಿಂಪಡಿಸಿ."
+                                                          ],
+                                "prevention_en":  [
+                                                      "Prune dense lower foliage for airflow.",
+                                                      "Use drip irrigation and organic mulching.",
+                                                      "Destroy crop debris after harvest."
+                                                  ],
+                                "prevention_kn":  [
+                                                      "ಕೆಳಗಿನ ದಟ್ಟವಾದ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ಗಾಳಿಯಾಡುವಂತೆ ಮಾಡಿ.",
+                                                      "ಹನಿ ನೀರಾವರಿ ಮತ್ತು ಮಲ್ಚಿಂಗ್ ಬಳಸಿ.",
+                                                      "ಕೊಯ್ಲಿನ ನಂತರ ಬೆಳೆಯ ಉಳಿಕೆಗಳನ್ನು ನಾಶಪಡಿಸಿ."
+                                                  ]
+                            },
+    "Tomato__Tomato_YellowLeaf__Curl_Virus":  {
+                                                  "crop_id":  "tomato",
+                                                  "crop_en":  "Tomato",
+                                                  "crop_kn":  "ಟೊಮೆಟೊ",
+                                                  "disease_en":  "Tomato Yellow Leaf Curl Virus (TYLCV)",
+                                                  "disease_kn":  "ಟೊಮೆಟೊ ಹಳದಿ ಎಲೆ ಸುರುಳಿ ರೋಗ (ಎಲೆ ಮುಟುರು)",
+                                                  "pathogen":  "Begomovirus (Transmitted by Whitefly)",
+                                                  "severity":  "High",
+                                                  "is_healthy":  false,
+                                                  "summary_en":  "Transmitted by whiteflies, causing severe stunting, upward leaf curling, yellowing margins, and flower drop.",
+                                                  "summary_kn":  "ಬಿಳಿನೊಣಗಳಿಂದ ಹರಡುವ ಈ ವೈರಸ್ ರೋಗದಿಂದ ಎಲೆಗಳು ಮೇಲ್ಮುಖವಾಗಿ ಸುರುಳಿಯಾಗಿ ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗುತ್ತವೆ.",
+                                                  "symptoms_en":  [
+                                                                      "Upward cupping and curling of young leaves with yellow margins",
+                                                                      "Severely stunted bushy plant growth",
+                                                                      "Blossom drop with little to no fruit set"
+                                                                  ],
+                                                  "symptoms_kn":  [
+                                                                      "ಹೊಸ ಎಲೆಗಳು ಮೇಲ್ಮುಖವಾಗಿ ಸುರುಳಿಯಾಗಿ ಅಂಚು ಹಳದಿಯಾಗುವುದು",
+                                                                      "ಗಿಡದ ಬೆಳವಣಿಗೆ ಸಂಪೂರ್ಣ ಕುಂಠಿತಗೊಳ್ಳುವುದು",
+                                                                      "ಹೂವುಗಳು ಉದುರಿ ಕಾಯಿ ಕಟ್ಟುವುದು ನಿಲ್ಲುವುದು"
+                                                                  ],
+                                                  "organic_treatments_en":  [
+                                                                                "Uproot and destroy infected plants immediately.",
+                                                                                "Control whiteflies using Neem Oil (4 ml/L) + Pongamia oil (2 ml/L) every 7 days.",
+                                                                                "Spray Verticillium lecanii (5 g/L) in the evening."
+                                                                            ],
+                                                  "organic_treatments_kn":  [
+                                                                                "ಬಾಧಿತ ಗಿಡಗಳನ್ನು ತಕ್ಷಣ ಕಿತ್ತು ನಾಶಪಡಿಸಿ.",
+                                                                                "ಪ್ರತಿ 7 ದಿನಕ್ಕೊಮ್ಮೆ 4 ಮಿ.ಲೀ ಬೇವಿನ ಎಣ್ಣೆ + 2 ಮಿ.ಲೀ ಹೊಂಗೆ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ.",
+                                                                                "ಸಂಜೆ ವೇಳೆ 5 ಗ್ರಾಂ/ಲೀ ವರ್ಟಿಸಿಲಿಯಂ ಲೆಕಾನಿ ಸಿಂಪಡಿಸಿ."
+                                                                            ],
+                                                  "prevention_en":  [
+                                                                        "Install yellow sticky traps (15-20 per acre).",
+                                                                        "Raise seedlings in 40-mesh insect-proof net houses.",
+                                                                        "Plant TYLCV-resistant hybrids like Arka Rakshak."
+                                                                    ],
+                                                  "prevention_kn":  [
+                                                                        "ಎಕರೆಗೆ 15-20 ಹಳದಿ ಅಂಟು ಬಲೆಗಳನ್ನು ಅಳವಡಿಸಿ.",
+                                                                        "40-ಮೆಶ್ ಕೀಟ ನಿರೋಧಕ ಪರದೆಯಲ್ಲಿ ಸಸಿ ಬೆಳೆಸಿ.",
+                                                                        "ಅರ್ಕಾ ರಕ್ಷಕ್ ನಂತಹ ರೋಗ ನಿರೋಧಕ ತಳಿ ಬೆಳೆಯಿರಿ."
+                                                                    ]
+                                              },
+    "Tomato__Tomato_mosaic_virus":  {
+                                        "crop_id":  "tomato",
+                                        "crop_en":  "Tomato",
+                                        "crop_kn":  "ಟೊಮೆಟೊ",
+                                        "disease_en":  "Tomato Mosaic Virus (ToMV)",
+                                        "disease_kn":  "ಟೊಮೆಟೊ ಮೊಸಾಯಿಕ್ ವೈರಸ್ ರೋಗ",
+                                        "pathogen":  "Tobamovirus (Contact-Transmitted Virus)",
+                                        "severity":  "High",
+                                        "is_healthy":  false,
+                                        "summary_en":  "Highly contagious contact virus causing light-and-dark green mottled mosaic patterns and distorted leaves.",
+                                        "summary_kn":  "ಸ್ಪರ್ಶದಿಂದ ಹರಡುವ ಈ ವೈರಸ್ ರೋಗದಿಂದ ಎಲೆಗಳ ಮೇಲೆ ತಿಳಿ ಮತ್ತು ಗಾಢ ಹಸಿರು ಮಚ್ಚೆಗಳು ಹಾಗೂ ವಿರೂಪಗೊಳ್ಳುವಿಕೆ ಕಾಣಿಸುತ್ತದೆ.",
+                                        "symptoms_en":  [
+                                                            "Light green and dark green mottled mosaic pattern on leaves",
+                                                            "Narrow fern-like distortion of young leaflets",
+                                                            "Uneven fruit ripening with internal browning"
+                                                        ],
+                                        "symptoms_kn":  [
+                                                            "ಎಲೆಗಳ ಮೇಲೆ ತಿಳಿ ಮತ್ತು ಗಾಢ ಹಸಿರು ಮಚ್ಚೆಗಳು",
+                                                            "ಹೊಸ ಎಲೆಗಳು ಕಿರಿದಾಗಿ ವಿರೂಪಗೊಳ್ಳುವುದು",
+                                                            "ಹಣ್ಣುಗಳು ಸಮನಾಗಿ ಹಣ್ಣಾಗದೆ ಒಳಭಾಗ ಕಂದಾಗುವುದು"
+                                                        ],
+                                        "organic_treatments_en":  [
+                                                                      "Uproot and destroy infected plants carefully.",
+                                                                      "Dip hands and tools in 1:9 raw milk-to-water solution between plants.",
+                                                                      "Spray raw cow milk (100 ml/L) every 10 days preventively."
+                                                                  ],
+                                        "organic_treatments_kn":  [
+                                                                      "ರೋಗಗ್ರಸ್ತ ಗಿಡಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಕಿತ್ತು ಸುಟ್ಟುಹಾಕಿ.",
+                                                                      "ಕೈ ಮತ್ತು ಕತ್ತರಿಗಳನ್ನು 1:9 ಹಸಿ ಹಾಲು-ನೀರಿನ ದ್ರಾವಣದಲ್ಲಿ ಅದ್ದಿ ಸ್ವಚ್ಛಗೊಳಿಸಿ.",
+                                                                      "ಪ್ರತಿ 10 ದಿನಕ್ಕೊಮ್ಮೆ 100 ಮಿ.ಲೀ/ಲೀ ಹಸಿ ಹಾಲು ಸಿಂಪಡಿಸಿ."
+                                                                  ],
+                                        "prevention_en":  [
+                                                              "Wash hands with soap and milk before handling plants.",
+                                                              "Use certified virus-free seeds.",
+                                                              "Sanitize nursery trays and stakes."
+                                                          ],
+                                        "prevention_kn":  [
+                                                              "ಗಿಡ ಮುಟ್ಟುವ ಮುನ್ನ ಕೈಗಳನ್ನು ಸಾಬೂನು ಮತ್ತು ಹಾಲಿನಿಂದ ತೊಳೆಯಿರಿ.",
+                                                              "ವೈರಸ್-ಮುಕ್ತ ಬೀಜಗಳನ್ನು ಬಳಸಿ.",
+                                                              "ನರ್ಸರಿ ಟ್ರೇ ಮತ್ತು ಕೋಲುಗಳನ್ನು ಶುದ್ಧೀಕರಿಸಿ."
+                                                          ]
+                                    },
+    "Tomato_healthy":  {
+                           "crop_id":  "tomato",
+                           "crop_en":  "Tomato",
+                           "crop_kn":  "ಟೊಮೆಟೊ",
+                           "disease_en":  "Healthy Tomato Leaf",
+                           "disease_kn":  "ಆರೋಗ್ಯಕರ ಟೊಮೆಟೊ ಎಲೆ",
+                           "pathogen":  "None (Healthy)",
+                           "severity":  "None",
+                           "is_healthy":  true,
+                           "summary_en":  "Compound tomato foliage shows deep green chlorophyll, flat uncurled leaflets, and zero disease symptoms.",
+                           "summary_kn":  "ಟೊಮೆಟೊ ಎಲೆಗಳು ಗಾಢ ಹಸಿರು ಬಣ್ಣದಿಂದ ಕೂಡಿದ್ದು, ಯಾವುದೇ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲದೆ ಆರೋಗ್ಯವಾಗಿವೆ.",
+                           "symptoms_en":  [
+                                               "Deep uniform green leaflets with crisp edges",
+                                               "Flat open leaf posture without curling",
+                                               "No spots, concentric rings, or webbing"
+                                           ],
+                           "symptoms_kn":  [
+                                               "ಸಮನಾದ ಗಾಢ ಹಸಿರು ಬಣ್ಣದ ಎಲೆಗಳು",
+                                               "ಸುರುಳಿಯಾಗದ ನೇರವಾದ ಎಲೆಗಳು",
+                                               "ಯಾವುದೇ ಕಲೆಗಳು ಅಥವಾ ಬಲೆಗಳಿಲ್ಲ"
+                                           ],
+                           "organic_treatments_en":  [
+                                                         "No curative treatment needed. Spray Panchagavya (30 ml/L) every 15-20 days.",
+                                                         "Apply preventive Neem Oil (3 ml/L) every 3 weeks."
+                                                     ],
+                           "organic_treatments_kn":  [
+                                                         "ಯಾವುದೇ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ. 15-20 ದಿನಕ್ಕೊಮ್ಮೆ ಪಂಚಗವ್ಯ (30 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+                                                         "3 ವಾರಕ್ಕೊಮ್ಮೆ 3 ಮಿ.ಲೀ/ಲೀ ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ."
+                                                     ],
+                           "prevention_en":  [
+                                                 "Stake plants and mulch root zone with straw.",
+                                                 "Install yellow sticky traps early."
+                                             ],
+                           "prevention_kn":  [
+                                                 "ಗಿಡಗಳಿಗೆ ಆಧಾರ ನೀಡಿ ಮತ್ತು ಬುಡಕ್ಕೆ ಮಲ್ಚಿಂಗ್ ಹಾಕಿ.",
+                                                 "ಆರಂಭದಲ್ಲೇ ಹಳದಿ ಅಂಟು ಬಲೆ ಅಳವಡಿಸಿ."
+                                             ]
+                       }
+   }
