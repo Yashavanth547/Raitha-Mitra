@@ -1,0 +1,650 @@
+{
+  "Apple___Apple_scab": {
+    "crop_id": "apple",
+    "crop_en": "Apple",
+    "crop_kn": "ಸೇಬು",
+    "disease_en": "Apple Scab",
+    "disease_kn": "ಸೇಬು ಎಲೆ ಕಲೆ ರೋಗ (ಆ್ಯಪಲ್ ಸ್ಕ್ಯಾಬ್)",
+    "pathogen": "Venturia inaequalis (Fungus)",
+    "severity": "Moderate",
+    "is_healthy": false,
+    "summary_en": "Olive-green to dark brown velvety lesions appear on upper leaf surfaces and young fruit, causing premature leaf drop.",
+    "summary_kn": "ಎಲೆಗಳ ಮೇಲ್ಭಾಗ ಮತ್ತು ಎಳೆಯ ಹಣ್ಣುಗಳ ಮೇಲೆ ಆಲಿವ್-ಹಸಿರು ಬಣ್ಣದಿಂದ ಕಂದು ಬಣ್ಣದ ಮಚ್ಚೆಗಳು ಕಾಣಿಸಿಕೊಂಡು ಎಲೆಗಳು ಉದುರುತ್ತವೆ.",
+    "symptoms_en": [
+      "Olive-green circular spots turning dark brown or black on leaves",
+      "Puckered or twisted young leaf blades around lesions",
+      "Corky, scabby raised patches on developing apples"
+    ],
+    "symptoms_kn": [
+      "ಎಲೆಗಳ ಮೇಲೆ ಆಲಿವ್-ಹಸಿರು ಚುಕ್ಕೆಗಳು ಕ್ರಮೇಣ ಕಪ್ಪು ಅಥವಾ ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗುತ್ತವೆ",
+      "ರೋಗಪೀಡಿತ ಎಲೆಗಳು ಸುಕ್ಕುಗಟ್ಟಿ ತಿರುಚಿಕೊಂಡಂತೆ ಕಾಣುತ್ತವೆ",
+      "ಬೆಳೆಯುತ್ತಿರುವ ಹಣ್ಣುಗಳ ಮೇಲೆ ಒರಟಾದ ಗಾಯದ ಕಲೆಗಳು ಉಂಟಾಗುತ್ತವೆ"
+    ],
+    "organic_treatments_en": [
+      "Spray wettable sulfur (3 g/L water) or potassium bicarbonate (5 g/L) at 10-day intervals during humid weather.",
+      "Apply cold-pressed Neem Oil 1500 PPM (3 ml/L) mixed with 1 ml natural soap emulsifier early morning.",
+      "Foliar drench with fermented Panchagavya (30 ml/L) and Trichoderma viride (5 g/L) to suppress fungal sporulation."
+    ],
+    "organic_treatments_kn": [
+      "ತೇವಾಂಶ ಹೆಚ್ಚಿರುವಾಗ 10 ದಿನಗಳ ಅಂತರದಲ್ಲಿ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 3 ಗ್ರಾಂ ನೀರಿನಲ್ಲಿ ಕರಗುವ ಗಂಧಕ ಅಥವಾ 5 ಗ್ರಾಂ ಪೊಟ್ಯಾಸಿಯಂ ಬೈಕಾರ್ಬನೇಟ್ ಸಿಂಪಡಿಸಿ.",
+      "ಬೆಳಗಿನ ವೇಳೆಯಲ್ಲಿ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 3 ಮಿ.ಲೀ ಬೇವಿನ ಎಣ್ಣೆ (1500 PPM) ಮತ್ತು 1 ಮಿ.ಲೀ ನೈಸರ್ಗಿಕ ಸಾಬೂನು ದ್ರಾವಣ ಬೆರೆಸಿ ಸಿಂಪಡಿಸಿ.",
+      "ಶಿಲೀಂಧ್ರದ ಹರಡುವಿಕೆ ತಡೆಯಲು 30 ಮಿ.ಲೀ ಪಂಚಗವ್ಯ ಮತ್ತು 5 ಗ್ರಾಂ ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ ದ್ರಾವಣವನ್ನು ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Rake and compost or destroy fallen infected leaves after harvest to eliminate overwintering spores.",
+      "Prune canopy branches annually to improve sunlight penetration and airflow.",
+      "Apply 5% urea solution on fallen orchard leaves in late autumn to speed up decomposition."
+    ],
+    "prevention_kn": [
+      "ಕೊಯ್ಲಿನ ನಂತರ ಉದುರಿದ ರೋಗಗ್ರಸ್ತ ಎಲೆಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ ನಾಶಪಡಿಸಿ ಅಥವಾ ಕಾಂಪೋಸ್ಟ್ ಮಾಡಿ.",
+      "ಬೆಳಕು ಮತ್ತು ಗಾಳಿ ಸರಾಗವಾಗಿ ಆಡುವಂತೆ ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮರದ ಕೊಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಿ (ಪ್ರೂನಿಂಗ್).",
+      "ಮಣ್ಣಿನಲ್ಲಿರುವ ರೋಗಾಣುಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ಬೆಳೆ ಕಟಾವಿನ ನಂತರ 5% ಯೂರಿಯಾ ಅಥವಾ ಬೇವಿನ ಹಿಂಡಿ ಬಳಸಿ."
+    ]
+  },
+  "Apple___Black_rot": {
+    "crop_id": "apple",
+    "crop_en": "Apple",
+    "crop_kn": "ಸೇಬು",
+    "disease_en": "Apple Black Rot",
+    "disease_kn": "ಸೇಬು ಕಪ್ಪು ಕೊಳೆ ರೋಗ",
+    "pathogen": "Botryosphaeria obtusa (Fungus)",
+    "severity": "High",
+    "is_healthy": false,
+    "summary_en": "Distinct frog-eye leaf spots with purple margins and tan centers develop alongside sunken bark cankers.",
+    "summary_kn": "ಎಲೆಗಳ ಮೇಲೆ ನೇರಳೆ ಅಂಚು ಮತ್ತು ಕಂದು ಮಧ್ಯಭಾಗದ ಕಣ್ಣಿನ ಆಕಾರದ ಕಲೆಗಳು ಹಾಗೂ ಕಾಂಡದ ಮೇಲೆ ಕೊಳೆತ ಕಾಣಿಸುತ್ತದೆ.",
+    "symptoms_en": [
+      "Circular 'frog-eye' lesions with purple borders and tan-brown centers",
+      "Expanding brown concentric rings on maturing fruit",
+      "Reddish-brown sunken cankers on woody limbs and twigs"
+    ],
+    "symptoms_kn": [
+      "ನೇರಳೆ ಬಣ್ಣದ ಅಂಚು ಮತ್ತು ತಿಳಿ ಕಂದು ಮಧ್ಯಭಾಗವಿರುವ ವೃತ್ತಾಕಾರದ ಕಲೆಗಳು",
+      "ಹಣ್ಣುಗಳ ಮೇಲೆ ವಿಸ್ತರಿಸುವ ಕಂದು ಬಣ್ಣದ ಉಂಗುರದಂತಹ ಕೊಳೆ",
+      "ಕೊಂಬೆ ಮತ್ತು ಕಾಂಡಗಳ ತೊಗಟೆಯ ಮೇಲೆ ಕೆಂಪು-ಕಂದು ಬಣ್ಣದ ಒಣಗಿದ ಗುಳಿಗಳು"
+    ],
+    "organic_treatments_en": [
+      "Apply 1% Bordeaux mixture (10 g copper sulfate + 10 g quicklime in 1 L water) prior to bud break and post-petal fall.",
+      "Paint pruned branch wounds with Chaubattia paste or Trichoderma harzianum slurry (20 g/L).",
+      "Spray neem seed kernel extract (NSKE 5%) at 12-day intervals to halt secondary leaf spotting."
+    ],
+    "organic_treatments_kn": [
+      "ಮೊಗ್ಗು ಒಡೆಯುವ ಮುನ್ನ ಮತ್ತು ಹೂವು ಉದುರಿದ ನಂತರ 1% ಬೋರ್ಡೋ ದ್ರಾವಣ (1 ಲೀ ನೀರಿಗೆ 10 ಗ್ರಾಂ ಮೈಲುತುತ್ತ + 10 ಗ್ರಾಂ ಸುಣ್ಣ) ಸಿಂಪಡಿಸಿ.",
+      "ಕತ್ತರಿಸಿದ ಕೊಂಬೆಗಳ ಗಾಯಗಳಿಗೆ ಟ್ರೈಕೋಡರ್ಮಾ ಹರ್ಜಿಯಾನಮ್ ಲೇಪನ (20 ಗ್ರಾಂ/ಲೀ) ಹಚ್ಚಿ.",
+      "ಎಲೆ ಕಲೆ ಹರಡುವಿಕೆ ತಡೆಯಲು 12 ದಿನಕ್ಕೊಮ್ಮೆ 5% ಬೇವಿನ ಬೀಜದ ಕಷಾಯ (NSKE) ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Remove mummified fruits and prune out dead, cankered branches at least 15 cm below visible infection.",
+      "Disinfect pruning shears with 70% isopropyl alcohol or neem-turmeric wash between cuts.",
+      "Maintain balanced soil organic carbon and potassium to strengthen tree bark."
+    ],
+    "prevention_kn": [
+      "ಮರದಲ್ಲಿ ಉಳಿದ ಒಣಗಿದ ಹಣ್ಣುಗಳು ಮತ್ತು ರೋಗಪೀಡಿತ ಕೊಂಬೆಗಳನ್ನು ಕನಿಷ್ಠ 15 ಸೆಂ.ಮೀ ಕೆಳಗಿನಿಂದ ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ.",
+      "ಕತ್ತರಿಸುವ ಕತ್ತರಿಗಳನ್ನು ಪ್ರತಿ ಬಳಕೆಯ ನಂತರ ಶುದ್ಧೀಕರಿಸಿ.",
+      "ಮರದ ರೋಗನಿರೋಧಕ ಶಕ್ತಿ ಹೆಚ್ಚಿಸಲು ಸಾವಯವ ಗೊಬ್ಬರ ಮತ್ತು ಪೊಟ್ಯಾಶ್ ಅಂಶವನ್ನು ಸಮತೋಲನದಲ್ಲಿಡಿ."
+    ]
+  },
+  "Apple___healthy": {
+    "crop_id": "apple",
+    "crop_en": "Apple",
+    "crop_kn": "ಸೇಬು",
+    "disease_en": "Healthy Apple Leaf",
+    "disease_kn": "ಆರೋಗ್ಯಕರ ಸೇಬು ಎಲೆ",
+    "pathogen": "None (Healthy)",
+    "severity": "None",
+    "is_healthy": true,
+    "summary_en": "Foliage exhibits uniform chlorophyll pigmentation, intact leaf margins, and zero fungal or bacterial lesions.",
+    "summary_kn": "ಎಲೆಯು ಸಮನಾದ ಹಸಿರು ಬಣ್ಣದಿಂದ ಕೂಡಿದ್ದು, ಯಾವುದೇ ಶಿಲೀಂಧ್ರ ಅಥವಾ ಬ್ಯಾಕ್ಟೀರಿಯಾ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲದೆ ಆರೋಗ್ಯವಾಗಿದೆ.",
+    "symptoms_en": [
+      "Deep uniform green lamina without chlorosis",
+      "Crisp serrated margins free of necrotic spots",
+      "No powdery mycelium or water-soaked patches"
+    ],
+    "symptoms_kn": [
+      "ಹಳದಿ ಬಣ್ಣವಿಲ್ಲದ ಗಾಢ ಹಸಿರು ಎಲೆ",
+      "ಕಲೆಗಳಿಲ್ಲದ ಶುದ್ಧ ಎಲೆಯ ಅಂಚುಗಳು",
+      "ಯಾವುದೇ ಬೂಷ್ಟು ಅಥವಾ ಕೊಳೆತದ ಲಕ್ಷಣಗಳಿಲ್ಲ"
+    ],
+    "organic_treatments_en": [
+      "No curative treatment required. Continue monthly foliar nutrition with Panchagavya (30 ml/L) or vermiwash (100 ml/L).",
+      "Apply 5 ml/L Neem Oil preventively once every 30 days during active spring flush."
+    ],
+    "organic_treatments_kn": [
+      "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ. ತಿಂಗಳಿಗೊಮ್ಮೆ ಪಂಚಗವ್ಯ (30 ಮಿ.ಲೀ/ಲೀ) ಅಥವಾ ಎರೆಜಲ (100 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+      "ಹೊಸ ಚಿಗುರು ಬರುವಾಗ ಮುಂಜಾಗ್ರತೆಯಾಗಿ 30 ದಿನಕ್ಕೊಮ್ಮೆ 5 ಮಿ.ಲೀ/ಲೀ ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Mulch tree basins with dried farm residue to preserve soil moisture and beneficial microbes.",
+      "Irrigate at root zone in early morning rather than overhead sprinkling."
+    ],
+    "prevention_kn": [
+      "ಮಣ್ಣಿನ ತೇವಾಂಶ ಮತ್ತು ಸೂಕ್ಷ್ಮಾಣುಜೀವಿಗಳ ರಕ್ಷಣೆಗೆ ಮರದ ಬುಡದಲ್ಲಿ ಒಣ ಹುಲ್ಲು ಅಥವಾ ಎಲೆಗಳ ಹೊದಿಕೆ (ಮಲ್ಚಿಂಗ್) ಹಾಕಿ.",
+      "ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಸಿಂಪಡಿಸುವ ಬದಲು ಬೆಳಗಿನ ವೇಳೆ ಬೇರಿಗೆ ಮಾತ್ರ ನೀರು ಹಾಯಿಸಿ."
+    ]
+  },
+  "Corn_(maize)___Common_rust_": {
+    "crop_id": "corn",
+    "crop_en": "Corn (Maize)",
+    "crop_kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "disease_en": "Corn Common Rust",
+    "disease_kn": "ಮೆಕ್ಕೆಜೋಳದ ಸಾಮಾನ್ಯ ತುಕ್ಕು ರೋಗ",
+    "pathogen": "Puccinia sorghi (Fungus)",
+    "severity": "Moderate",
+    "is_healthy": false,
+    "summary_en": "Cinnamon-brown powdery pustules erupt on both upper and lower leaf surfaces, reducing photosynthetic capacity.",
+    "summary_kn": "ಎಲೆಯ ಮೇಲ್ಭಾಗ ಮತ್ತು ಕೆಳಭಾಗದಲ್ಲಿ ದಾಲ್ಚಿನ್ನಿ-ಕಂದು ಬಣ್ಣದ ಪುಡಿಯಂತಹ ಗುಳ್ಳೆಗಳು ಕಾಣಿಸಿಕೊಂಡು ಬೆಳೆಯ ಬೆಳವಣಿಗೆಯನ್ನು ಕುಂಠಿತಗೊಳಿಸುತ್ತವೆ.",
+    "symptoms_en": [
+      "Elongated cinnamon-brown pustules scattered on both leaf surfaces",
+      "Ruptured leaf epidermis releasing rusty orange-brown spores",
+      "Darkening of pustules to black late in the season"
+    ],
+    "symptoms_kn": [
+      "ಎಲೆಯ ಎರಡೂ ಬದಿಗಳಲ್ಲಿ ಉದ್ದವಾದ ಕಂದು ಬಣ್ಣದ ತುಕ್ಕು ಗುಳ್ಳೆಗಳು",
+      "ಗುಳ್ಳೆಗಳು ಒಡೆದು ಕಿತ್ತಳೆ-ಕಂದು ಬಣ್ಣದ ಶಿಲೀಂಧ್ರ ಪುಡಿ ಹೊರಬರುವುದು",
+      "ಬೆಳೆಯ ಕೊನೆಯ ಹಂತದಲ್ಲಿ ಈ ಕಲೆಗಳು ಕಪ್ಪು ಬಣ್ಣಕ್ಕೆ ತಿರುಗುತ್ತವೆ"
+    ],
+    "organic_treatments_en": [
+      "Spray sour buttermilk fermented for 5 days (100 ml/L water) mixed with 2 g/L turmeric powder to inhibit rust spore germination.",
+      "Apply Pseudomonas fluorescens liquid formulation (10 ml/L) at first appearance of pustules, repeating after 10 days.",
+      "Foliar spray of sulfur dust or wettable sulfur (2.5 g/L) during cool, humid mornings."
+    ],
+    "organic_treatments_kn": [
+      "5 ದಿನ ಹುಳಿ ಬಂದ ಮಜ್ಜಿಗೆ (100 ಮಿ.ಲೀ/ಲೀ ನೀರಿಗೆ) ಮತ್ತು 2 ಗ್ರಾಂ ಅರಿಶಿನ ಪುಡಿ ಬೆರೆಸಿ ಸಿಂಪಡಿಸುವುದರಿಂದ ತುಕ್ಕು ರೋಗ ನಿಯಂತ್ರಣವಾಗುತ್ತದೆ.",
+      "ಗುಳ್ಳೆಗಳು ಕಾಣಿಸಿಕೊಂಡ ತಕ್ಷಣ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 10 ಮಿ.ಲೀ ಸ್ಯೂಡೋಮೊನಾಸ್ ಫ್ಲೋರೊಸೆನ್ಸ್ ದ್ರಾವಣವನ್ನು 10 ದಿನಗಳ ಅಂತರದಲ್ಲಿ ಎರಡು ಬಾರಿ ಸಿಂಪಡಿಸಿ.",
+      "ತಂಪಾದ ಬೆಳಗಿನ ವೇಳೆಯಲ್ಲಿ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 2.5 ಗ್ರಾಂ ನೀರಿನಲ್ಲಿ ಕರಗುವ ಗಂಧಕ ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Select locally adapted rust-tolerant maize hybrids or open-pollinated varieties.",
+      "Sow crops early at the onset of monsoon so plants mature before peak rust spore winds arrive.",
+      "Avoid excessive nitrogen fertilization, which creates lush, susceptible foliage."
+    ],
+    "prevention_kn": [
+      "ತುಕ್ಕು ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯಿರುವ ಮೆಕ್ಕೆಜೋಳದ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.",
+      "ಮುಂಗಾರು ಪ್ರಾರಂಭದಲ್ಲೇ ಬಿತ್ತನೆ ಮಾಡುವುದರಿಂದ ರೋಗದ ತೀವ್ರತೆ ಕಡಿಮೆ ಇರುತ್ತದೆ.",
+      "ಹೆಚ್ಚು ಸಾರಜನಕಯುಕ್ತ ಗೊಬ್ಬರ ಬಳಕೆಯನ್ನು ತಪ್ಪಿಸಿ, ಸಮತೋಲಿತ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ."
+    ]
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "crop_id": "corn",
+    "crop_en": "Corn (Maize)",
+    "crop_kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "disease_en": "Northern Corn Leaf Blight",
+    "disease_kn": "ಮೆಕ್ಕೆಜೋಳದ ಎಲೆ ಅಂಗಮಾರಿ ರೋಗ",
+    "pathogen": "Exserohilum turcicum (Fungus)",
+    "severity": "High",
+    "is_healthy": false,
+    "summary_en": "Long, cigar-shaped grayish-green to tan necrotic lesions coalesce across lower leaves and progress upward.",
+    "summary_kn": "ಕೆಳಗಿನ ಎಲೆಗಳ ಮೇಲೆ ಉದ್ದವಾದ ಬೂದು-ಹಸಿರು ಅಥವಾ ಕಂದು ಬಣ್ಣದ ಸಿಗಾರ್ ಆಕಾರದ ಕಲೆಗಳು ಕಾಣಿಸಿಕೊಂಡು ಮೇಲಿನ ಎಲೆಗಳಿಗೆ ಹರಡುತ್ತವೆ.",
+    "symptoms_en": [
+      "Elliptical, cigar-shaped gray-green lesions 3–15 cm long",
+      "Lesions turn tan-brown with dark dusty sporulation zones in high humidity",
+      "Severe blighting causes premature drying of upper leaves and reduced cob fill"
+    ],
+    "symptoms_kn": [
+      "3 ರಿಂದ 15 ಸೆಂ.ಮೀ ಉದ್ದದ ಬೂದು-ಹಸಿರು ಸಿಗಾರ್ ಆಕಾರದ ಮಚ್ಚೆಗಳು",
+      "ಹೆಚ್ಚಿನ ತೇವಾಂಶದಲ್ಲಿ ಕಲೆಗಳ ಮೇಲೆ ಕಪ್ಪು ಬೂಷ್ಟು ಬೆಳೆಯುತ್ತದೆ",
+      "ತೀವ್ರವಾದಾಗ ಎಲೆಗಳು ಒಣಗಿ ತೆನೆಗಳಲ್ಲಿ ಕಾಳು ಕಟ್ಟುವುದು ಕಡಿಮೆಯಾಗುತ್ತದೆ"
+    ],
+    "organic_treatments_en": [
+      "Spray Trichoderma viride (5 g/L) + Neem Oil 1500 PPM (3 ml/L) thoroughly covering upper and lower leaf canopy.",
+      "Apply garlic-chili-ginger herbal extract (25 ml/L) combined with Jeevamrutha filtrate (100 ml/L) every 8–10 days.",
+      "Foliar application of Bacillus subtilis bio-fungicide (5 g/L) to arrest lesion expansion."
+    ],
+    "organic_treatments_kn": [
+      "ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 5 ಗ್ರಾಂ ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ ಮತ್ತು 3 ಮಿ.ಲೀ ಬೇವಿನ ಎಣ್ಣೆ (1500 PPM) ಬೆರೆಸಿ ಎಲೆಗಳ ಮೇಲೆಲ್ಲಾ ಚೆನ್ನಾಗಿ ಸಿಂಪಡಿಸಿ.",
+      "ಬೆಳ್ಳುಳ್ಳಿ-ಹಸಿಮೆಣಸಿನಕಾಯಿ-ಶುಂಠಿ ಕಷಾಯ (25 ಮಿ.ಲೀ/ಲೀ) ಮತ್ತು ಶೋಧಿಸಿದ ಜೀವಾಮೃತ (100 ಮಿ.ಲೀ/ಲೀ) 8-10 ದಿನಕ್ಕೊಮ್ಮೆ ಸಿಂಪಡಿಸಿ.",
+      "ರೋಗದ ತೀವ್ರತೆ ತಡೆಯಲು ಬ್ಯಾಸಿಲಸ್ ಸಬ್‌ಟಿಲಿಸ್ ಜೈವಿಕ ಶಿಲೀಂಧ್ರನಾಶಕ (5 ಗ್ರಾಂ/ಲೀ) ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Practice 2-year crop rotation with legumes (soybean, cowpea, or pigeon pea) to break residue carryover.",
+      "Incorporate Trichoderma-enriched FYM (2 kg Trichoderma per ton compost) into soil before sowing.",
+      "Maintain optimal plant spacing (60 x 20 cm) for canopy ventilation."
+    ],
+    "prevention_kn": [
+      "ರೋಗಾಣು ಚಕ್ರವನ್ನು ಮುರಿಯಲು ದ್ವಿದಳ ಧಾನ್ಯಗಳೊಂದಿಗೆ (ತೊಗರಿ, ಅಲಸಂದೆ, ಸೋಯಾಬೀನ್) ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+      "ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಪ್ರತಿ ಟನ್ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರಕ್ಕೆ 2 ಕೆ.ಜಿ ಟ್ರೈಕೋಡರ್ಮಾ ಬೆರೆಸಿ ಮಣ್ಣಿಗೆ ಸೇರಿಸಿ.",
+      "ಗಾಳಿ ಬೆಳಕು ಆಡುವಂತೆ ಸಾಲಿನಿಂದ ಸಾಲಿಗೆ 60 ಸೆಂ.ಮೀ ಮತ್ತು ಗಿಡದಿಂದ ಗಿಡಕ್ಕೆ 20 ಸೆಂ.ಮೀ ಅಂತರ ಕಾಯ್ದುಕೊಳ್ಳಿ."
+    ]
+  },
+  "Corn_(maize)___healthy": {
+    "crop_id": "corn",
+    "crop_en": "Corn (Maize)",
+    "crop_kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "disease_en": "Healthy Corn Leaf",
+    "disease_kn": "ಆರೋಗ್ಯಕರ ಮೆಕ್ಕೆಜೋಳ ಎಲೆ",
+    "pathogen": "None (Healthy)",
+    "severity": "None",
+    "is_healthy": true,
+    "summary_en": "Broad, vigorous maize leaf blade with strong midrib and clean parallel venation free of rust or blight.",
+    "summary_kn": "ದೃಢವಾದ ಮಧ್ಯದ ನರ ಮತ್ತು ಶುದ್ಧ ಹಸಿರು ಬಣ್ಣದೊಂದಿಗೆ ತುಕ್ಕು ಅಥವಾ ಅಂಗಮಾರಿ ರೋಗವಿಲ್ಲದ ಆರೋಗ್ಯಕರ ಎಲೆ.",
+    "symptoms_en": [
+      "Rich dark-green leaf tissue along parallel veins",
+      "Absence of rust pustules or elliptical lesions",
+      "Firm turgid blade indicating balanced hydration"
+    ],
+    "symptoms_kn": [
+      "ಸಮಾನಾಂತರ ನರಗಳೊಂದಿಗೆ ಗಾಢ ಹಸಿರು ಬಣ್ಣದ ಎಲೆ",
+      "ತುಕ್ಕು ಅಥವಾ ಉದ್ದನೆಯ ಕಲೆಗಳಿಲ್ಲದ ಶುದ್ಧ ಮೇಲ್ಮೈ",
+      "ಸಮತೋಲಿತ ನೀರಿನ ಅಂಶವನ್ನು ತೋರುವ ದೃಢ ಎಲೆ"
+    ],
+    "organic_treatments_en": [
+      "No treatment needed. Top-dress with Jeevamrutha (200 L/acre via irrigation) at knee-high and tasseling stages.",
+      "Optional preventive Neem Oil (3 ml/L) spray if neighboring fields show rust."
+    ],
+    "organic_treatments_kn": [
+      "ಯಾವುದೇ ಚಿಕಿತ್ಸೆ ಬೇಕಾಗಿಲ್ಲ. ಮೊಣಕಾಲು ಎತ್ತರದ ಹಂತದಲ್ಲಿ ನೀರಾವರಿ ಮೂಲಕ ಎಕರೆಗೆ 200 ಲೀಟರ್ ಜೀವಾಮೃತ ನೀಡಿ.",
+      "ಪಕ್ಕದ ಜಮೀನಿನಲ್ಲಿ ತುಕ್ಕು ರೋಗ ಕಂಡುಬಂದರೆ ಮುಂಜಾಗ್ರತೆಯಾಗಿ 3 ಮಿ.ಲೀ/ಲೀ ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Intercrop maize with cowpea or green gram to suppress weeds and fix atmospheric nitrogen.",
+      "Inspect lower leaves weekly after heavy dew or rainfall."
+    ],
+    "prevention_kn": [
+      "ಕಳೆ ನಿಯಂತ್ರಣ ಮತ್ತು ಮಣ್ಣಿನ ಫಲವತ್ತತೆಗಾಗಿ ಅಲಸಂದೆ ಅಥವಾ ಹೆಸರುಕಾಳನ್ನು ಅಂತರ ಬೆಳೆಯಾಗಿ ಬೆಳೆಯಿರಿ.",
+      "ಮಳೆ ಅಥವಾ ಹೆಚ್ಚಿನ ಇಬ್ಬನಿ ಬಿದ್ದ ನಂತರ ವಾರಕ್ಕೊಮ್ಮೆ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+    ]
+  },
+  "Grape___Black_rot": {
+    "crop_id": "grape",
+    "crop_en": "Grape",
+    "crop_kn": "ದ್ರಾಕ್ಷಿ",
+    "disease_en": "Grape Black Rot",
+    "disease_kn": "ದ್ರಾಕ್ಷಿ ಕಪ್ಪು ಕೊಳೆ ರೋಗ",
+    "pathogen": "Guignardia bidwellii (Fungus)",
+    "severity": "High",
+    "is_healthy": false,
+    "summary_en": "Reddish-brown circular leaf spots containing tiny black pycnidia rings; infected berries shrivel into hard black mummies.",
+    "summary_kn": "ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪು ಚುಕ್ಕೆಗಳಿರುವ ಕೆಂಪು-ಕಂದು ವೃತ್ತಾಕಾರದ ಕಲೆಗಳು ಕಾಣಿಸಿಕೊಂಡು, ಹಣ್ಣುಗಳು ಒಣಗಿ ಕಪ್ಪು ಕಲ್ಲುಗಳಂತಾಗುತ್ತವೆ.",
+    "symptoms_en": [
+      "Tan-brown circular leaf spots bordered by a dark brown margin",
+      "Pinhead-sized black fungal fruiting bodies arranged in a ring inside spots",
+      "Berries turn brown, shrivel, and dry into hard black mummies"
+    ],
+    "symptoms_kn": [
+      "ಕಡು ಕಂದು ಅಂಚನ್ನು ಹೊಂದಿರುವ ವೃತ್ತಾಕಾರದ ಕಂದು ಎಲೆ ಕಲೆಗಳು",
+      "ಕಲೆಯ ಒಳಗೆ ಉಂಗುರದ ಆಕಾರದಲ್ಲಿ ಸಣ್ಣ ಕಪ್ಪು ಬಿಂದುವಿನಂತಹ ಶಿಲೀಂಧ್ರ ಕಣಗಳು",
+      "ದ್ರಾಕ್ಷಿ ಹಣ್ಣುಗಳು ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಒಣಗಿ ಕಪ್ಪಾಗಿ ಗಟ್ಟಿಯಾಗುತ್ತವೆ"
+    ],
+    "organic_treatments_en": [
+      "Spray 1% Bordeaux mixture or potassium silicate (4 ml/L) starting at 10 cm shoot length every 14 days.",
+      "Apply Neem Oil 1500 PPM (4 ml/L) + Bacillus subtilis (5 g/L) on foliage and young fruit clusters.",
+      "Use fermented Dashaparni Ark (25 ml/L) as a broad-spectrum organic botanical barrier."
+    ],
+    "organic_treatments_kn": [
+      "ಚಿಗುರು 10 ಸೆಂ.ಮೀ ಬೆಳೆದಾಗ 14 ದಿನಗಳಿಗೊಮ್ಮೆ 1% ಬೋರ್ಡೋ ದ್ರಾವಣ ಅಥವಾ ಪೊಟ್ಯಾಸಿಯಂ ಸಿಲಿಕೇಟ್ (4 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+      "ಎಲೆ ಮತ್ತು ಎಳೆಯ ಗೊಂಚಲುಗಳ ಮೇಲೆ ಬೇವಿನ ಎಣ್ಣೆ 1500 PPM (4 ಮಿ.ಲೀ/ಲೀ) ಮತ್ತು ಬ್ಯಾಸಿಲಸ್ ಸಬ್‌ಟಿಲಿಸ್ (5 ಗ್ರಾಂ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+      "ರೋಗ ನಿಯಂತ್ರಣಕ್ಕೆ ದಶಪರ್ಣಿ ಅರ್ಕ (25 ಮಿ.ಲೀ/ಲೀ ನೀರಿಗೆ) ಬಳಸಿ."
+    ],
+    "prevention_en": [
+      "Remove and bury or burn all shriveled mummified berries from vines and vineyard floor during pruning.",
+      "Train shoots on trellises and remove excess basal leaves around fruit clusters for rapid drying after rain.",
+      "Keep vineyard rows weed-free to prevent stagnant humidity."
+    ],
+    "prevention_kn": [
+      "ಕತ್ತರಿಸುವ ಸಮಯದಲ್ಲಿ ಬಳ್ಳಿ ಮತ್ತು ನೆಲದ ಮೇಲಿರುವ ಒಣಗಿದ ರೋಗಗ್ರಸ್ತ ಹಣ್ಣುಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತೆಗೆದು ಸುಟ್ಟುಹಾಕಿ.",
+      "ಮಳೆ ಬಿದ್ದ ನಂತರ ಬೇಗ ಒಣಗಲು ಗೊಂಚಲುಗಳ ಸುತ್ತಲಿನ ಹೆಚ್ಚುವರಿ ಎಲೆಗಳನ್ನು ತೆಗೆದು ಗಾಳಿಯಾಡುವಂತೆ ಮಾಡಿ.",
+      "ತೋಟದಲ್ಲಿ ತೇವಾಂಶ ನಿಲ್ಲದಂತೆ ಕಳೆಗಳನ್ನು ನಿಯಂತ್ರಣದಲ್ಲಿಡಿ."
+    ]
+  },
+  "Grape___healthy": {
+    "crop_id": "grape",
+    "crop_en": "Grape",
+    "crop_kn": "ದ್ರಾಕ್ಷಿ",
+    "disease_en": "Healthy Grape Leaf",
+    "disease_kn": "ಆರೋಗ್ಯಕರ ದ್ರಾಕ್ಷಿ ಎಲೆ",
+    "pathogen": "None (Healthy)",
+    "severity": "None",
+    "is_healthy": true,
+    "summary_en": "Palmate grapevine leaf displays vigorous green lobes with clean veins and no necrotic spotting or mildew.",
+    "summary_kn": "ಹಸ್ತದ ಆಕಾರದ ದ್ರಾಕ್ಷಿ ಎಲೆಯು ಶುದ್ಧ ನರಗಳು ಮತ್ತು ಗಾಢ ಹಸಿರು ಬಣ್ಣದೊಂದಿಗೆ ಸಂಪೂರ್ಣ ಆರೋಗ್ಯವಾಗಿದೆ.",
+    "symptoms_en": [
+      "Uniform deep green lobed leaf surface",
+      "No black pycnidia spots or powdery white patches",
+      "Healthy tendril and petiole vigor"
+    ],
+    "symptoms_kn": [
+      "ಸಮನಾದ ಗಾಢ ಹಸಿರು ಬಣ್ಣದ ಎಲೆಯ ಮೇಲ್ಮೈ",
+      "ಕಪ್ಪು ಚುಕ್ಕೆಗಳು ಅಥವಾ ಬಿಳಿ ಬೂಷ್ಟು ಇಲ್ಲದ ಸ್ಥಿತಿ",
+      "ಬಲಿಷ್ಠವಾದ ಬಳ್ಳಿ ಮತ್ತು ಎಲೆ ಕಾಂಡ"
+    ],
+    "organic_treatments_en": [
+      "No curative spray required. Nourish vines with vermicompost tea or Panchagavya (30 ml/L) every 21 days.",
+      "Preventive spray of diluted sour buttermilk (50 ml/L) during cloudy monsoon spells."
+    ],
+    "organic_treatments_kn": [
+      "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ. 21 ದಿನಕ್ಕೊಮ್ಮೆ ಪಂಚಗವ್ಯ (30 ಮಿ.ಲೀ/ಲೀ) ಅಥವಾ ಎರೆಹುಳು ಗೊಬ್ಬರದ ದ್ರಾವಣ ಸಿಂಪಡಿಸಿ.",
+      "ಮೋಡ ಕವಿದ ವಾತಾವರಣದಲ್ಲಿ ಮುಂಜಾಗ್ರತೆಯಾಗಿ ಹುಳಿ ಮಜ್ಜಿಗೆ ದ್ರಾವಣ (50 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Use drip irrigation to keep foliage dry and conserve water.",
+      "Maintain balanced canopy density through timely summer shoot thinning."
+    ],
+    "prevention_kn": [
+      "ಎಲೆಗಳು ಒಣಗಿರಲು ಮತ್ತು ನೀರು ಉಳಿತಾಯಕ್ಕಾಗಿ ಹನಿ ನೀರಾವರಿ ಪದ್ಧತಿ ಬಳಸಿ.",
+      "ಬೇಸಿಗೆಯಲ್ಲಿ ಹೆಚ್ಚುವರಿ ಕುಡಿಗಳನ್ನು ಕತ್ತರಿಸಿ ಸಮತೋಲಿತ ಎಲೆ ಹೊದಿಕೆ ಕಾಯ್ದುಕೊಳ್ಳಿ."
+    ]
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "crop_id": "pepper",
+    "crop_en": "Bell Pepper",
+    "crop_kn": "ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ",
+    "disease_en": "Pepper Bacterial Spot",
+    "disease_kn": "ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+    "pathogen": "Xanthomonas campestris pv. vesicatoria (Bacteria)",
+    "severity": "High",
+    "is_healthy": false,
+    "summary_en": "Water-soaked lesions turn dark brown to black with yellow halos, leading to severe defoliation and scabby fruit spots.",
+    "summary_kn": "ನೀರು ತುಂಬಿದಂತಹ ಸಣ್ಣ ಕಲೆಗಳು ಹಳದಿ ಅಂಚಿನೊಂದಿಗೆ ಕಪ್ಪು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಎಲೆಗಳು ಉದುರುತ್ತವೆ ಮತ್ತು ಕಾಯಿಗಳ ಮೇಲೆ ಕಲೆಗಳಾಗುತ್ತವೆ.",
+    "symptoms_en": [
+      "Small water-soaked spots on lower leaves turning dark brown or black",
+      "Yellowing (chlorotic halos) surrounding clustered lesions causing leaf drop",
+      "Raised, corky brown scabs on bell pepper fruits"
+    ],
+    "symptoms_kn": [
+      "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ನೀರು ತುಂಬಿದಂತಹ ಸಣ್ಣ ಚುಕ್ಕೆಗಳು ಕಪ್ಪು ಅಥವಾ ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗುತ್ತವೆ",
+      "ಕಲೆಗಳ ಸುತ್ತ ಹಳದಿ ಬಣ್ಣ ಕಾಣಿಸಿಕೊಂಡು ಎಲೆಗಳು ಬೇಗನೆ ಉದುರುತ್ತವೆ",
+      "ಮೆಣಸಿನಕಾಯಿಗಳ ಮೇಲೆ ಒರಟಾದ ಕಂದು ಗಾಯದ ಕಲೆಗಳು ಉಂಟಾಗುತ್ತವೆ"
+    ],
+    "organic_treatments_en": [
+      "Spray Pseudomonas fluorescens (10 g/L) + Neem Oil 1500 PPM (3 ml/L) every 7 days during wet weather.",
+      "Apply fermented cow urine + asafoetida (hing) + turmeric extract (30 ml cow urine + 2 g turmeric per liter) to suppress bacterial spread.",
+      "Use certified organic copper octanoate or 0.5% Bordeaux spray only if outbreak persists."
+    ],
+    "organic_treatments_kn": [
+      "ಮಳೆ ಅಥವಾ ತೇವಾಂಶವಿರುವಾಗ 7 ದಿನಕ್ಕೊಮ್ಮೆ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 10 ಗ್ರಾಂ ಸ್ಯೂಡೋಮೊನಾಸ್ ಫ್ಲೋರೊಸೆನ್ಸ್ ಮತ್ತು 3 ಮಿ.ಲೀ ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ.",
+      "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಹರಡುವಿಕೆ ತಡೆಯಲು ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 30 ಮಿ.ಲೀ ಗೋಮೂತ್ರ, ಚಿಟಿಕೆ ಇಂಗು ಮತ್ತು 2 ಗ್ರಾಂ ಅರಿಶಿನ ಬೆರೆಸಿ ಸಿಂಪಡಿಸಿ.",
+      "ರೋಗ ತೀವ್ರವಾಗಿದ್ದರೆ ಮಾತ್ರ ಸಾವಯವ ಪ್ರಮಾಣೀಕೃತ 0.5% ಬೋರ್ಡೋ ದ್ರಾವಣ ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Treat seeds in hot water (50°C for 25 minutes) or soak in Pseudomonas fluorescens slurry before nursery sowing.",
+      "Never work in pepper fields when leaves are wet with rain or morning dew to avoid mechanical spread.",
+      "Rotate away from solanaceous crops (tomato, potato, eggplant) for 3 years."
+    ],
+    "prevention_kn": [
+      "ನರ್ಸರಿ ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಬೀಜಗಳನ್ನು ಸ್ಯೂಡೋಮೊನಾಸ್ ಫ್ಲೋರೊಸೆನ್ಸ್ ದ್ರಾವಣದಲ್ಲಿ ಉಪಚರಿಸಿ (ಬೀಜೋಪಚಾರ).",
+      "ಎಲೆಗಳು ಒದ್ದೆಯಾಗಿರುವಾಗ ತೋಟದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಡಿ; ಇದು ರೋಗವನ್ನು ಇತರ ಗಿಡಗಳಿಗೆ ಹರಡುತ್ತದೆ.",
+      "ಟೊಮ್ಯಾಟೊ, ಆಲೂಗಡ್ಡೆ ಮತ್ತು ಬದನೆಕಾಯಿಯೊಂದಿಗೆ ಸತತವಾಗಿ ಬೆಳೆಯದೆ 3 ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ."
+    ]
+  },
+  "Pepper,_bell___healthy": {
+    "crop_id": "pepper",
+    "crop_en": "Bell Pepper",
+    "crop_kn": "ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ",
+    "disease_en": "Healthy Bell Pepper Leaf",
+    "disease_kn": "ಆರೋಗ್ಯಕರ ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ ಎಲೆ",
+    "pathogen": "None (Healthy)",
+    "severity": "None",
+    "is_healthy": true,
+    "summary_en": "Glossy, vibrant green bell pepper leaf with symmetrical venation and zero bacterial spots or curling.",
+    "summary_kn": "ಹೊಳಪಿನ ಗಾಢ ಹಸಿರು ಬಣ್ಣದೊಂದಿಗೆ ಯಾವುದೇ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ಅಥವಾ ಮುರುಟು ರೋಗವಿಲ್ಲದ ಆರೋಗ್ಯಕರ ಎಲೆ.",
+    "symptoms_en": [
+      "Smooth glossy dark-green upper leaf surface",
+      "Intact leaf margins with no yellow halos",
+      "No leaf curl, thrips scarring, or bacterial necrosis"
+    ],
+    "symptoms_kn": [
+      "ನಯವಾದ ಹೊಳೆಯುವ ಗಾಢ ಹಸಿರು ಮೇಲ್ಮೈ",
+      "ಹಳದಿ ಅಂಚುಗಳಿಲ್ಲದ ಶುದ್ಧ ಎಲೆಗಳು",
+      "ಮುರುಟು ಅಥವಾ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಕಲೆಗಳಿಲ್ಲದ ಸ್ಥಿತಿ"
+    ],
+    "organic_treatments_en": [
+      "No curative treatment required. Spray diluted Panchagavya (30 ml/L) every 15 days for blossom retention.",
+      "Preventive Neem Oil (2.5 ml/L) every 20 days keeps aphids and thrips away."
+    ],
+    "organic_treatments_kn": [
+      "ಯಾವುದೇ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ. ಹೂವು ಉದುರದಂತೆ ತಡೆಯಲು 15 ದಿನಕ್ಕೊಮ್ಮೆ ಪಂಚಗವ್ಯ (30 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+      "ರಸ ಹೀರುವ ಕೀಟಗಳಿಂದ ರಕ್ಷಣೆಗಾಗಿ 20 ದಿನಕ್ಕೊಮ್ಮೆ ಬೇವಿನ ಎಣ್ಣೆ (2.5 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Use silver-black organic mulch or straw mulch to prevent soil splash onto lower leaves.",
+      "Provide steady drip moisture to avoid blossom-end rot."
+    ],
+    "prevention_kn": [
+      "ಮಣ್ಣಿನ ಹನಿಗಳು ಕೆಳಗಿನ ಎಲೆಗಳಿಗೆ ಸಿಡಿಯದಂತೆ ಒಣ ಹುಲ್ಲಿನ ಮಲ್ಚಿಂಗ್ ಹಾಕಿ.",
+      "ನಿಯಮಿತ ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ತೇವಾಂಶ ಕಾಪಾಡಿ."
+    ]
+  },
+  "Potato___Early_blight": {
+    "crop_id": "potato",
+    "crop_en": "Potato",
+    "crop_kn": "ಆಲೂಗಡ್ಡೆ",
+    "disease_en": "Potato Early Blight",
+    "disease_kn": "ಆಲೂಗಡ್ಡೆ ಮುಂಗಾರು ಅಂಗಮಾರಿ ರೋಗ",
+    "pathogen": "Alternaria solani (Fungus)",
+    "severity": "Moderate",
+    "is_healthy": false,
+    "summary_en": "Dark brown concentric target-board lesions start on older lower leaves and progress upward under warm, humid cycles.",
+    "summary_kn": "ಮೊದಲು ಕೆಳಗಿನ ಹಳೆಯ ಎಲೆಗಳ ಮೇಲೆ ಗುರಿ ಹಲಗೆಯಂತಹ ಉಂಗುರ ಆಕಾರದ ಕಂದು ಕಲೆಗಳು ಕಾಣಿಸಿಕೊಂಡು ಮೇಲಕ್ಕೆ ಹರಡುತ್ತವೆ.",
+    "symptoms_en": [
+      "Dark brown to black spots with distinct concentric target rings",
+      "Narrow yellow chlorotic halo surrounding older lesions",
+      "Lower leaves wither, dry up, and remain attached or drop prematurely"
+    ],
+    "symptoms_kn": [
+      "ಗುರಿ ಹಲಗೆಯಂತೆ ಕಾಣುವ ಉಂಗುರ ಆಕಾರದ ಕಡು ಕಂದು ಅಥವಾ ಕಪ್ಪು ಕಲೆಗಳು",
+      "ಕಲೆಗಳ ಸುತ್ತ ತೆಳುವಾದ ಹಳದಿ ಬಣ್ಣದ ಅಂಚು",
+      "ಕೆಳಗಿನ ಎಲೆಗಳು ಒಣಗಿ ಸುರುಳಿಯಾಗಿ ಉದುರುವುದು"
+    ],
+    "organic_treatments_en": [
+      "Spray Trichoderma viride (5 g/L) mixed with cold-pressed Neem Oil (3 ml/L) at 7–10 day intervals.",
+      "Apply 5 g/L baking soda (sodium bicarbonate) + 3 ml/L neem oil + 1 ml soap solution to alter leaf surface pH against Alternaria.",
+      "Foliar drench with fermented sour buttermilk (100 ml/L) + garlic extract (15 ml/L) to boost foliar immunity."
+    ],
+    "organic_treatments_kn": [
+      "7-10 ದಿನಗಳ ಅಂತರದಲ್ಲಿ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 5 ಗ್ರಾಂ ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ ಮತ್ತು 3 ಮಿ.ಲೀ ಬೇವಿನ ಎಣ್ಣೆ ಬೆರೆಸಿ ಸಿಂಪಡಿಸಿ.",
+      "ಶಿಲೀಂಧ್ರ ಬೆಳವಣಿಗೆ ತಡೆಯಲು 5 ಗ್ರಾಂ ಅಡುಗೆ ಸೋಡಾ, 3 ಮಿ.ಲೀ ಬೇವಿನ ಎಣ್ಣೆ ಮತ್ತು 1 ಮಿ.ಲೀ ಸಾಬೂನು ದ್ರಾವಣವನ್ನು 1 ಲೀಟರ್ ನೀರಿನಲ್ಲಿ ಬೆರೆಸಿ ಸಿಂಪಡಿಸಿ.",
+      "ಎಲೆಗಳ ರೋಗನಿರೋಧಕ ಶಕ್ತಿ ಹೆಚ್ಚಿಸಲು ಹುಳಿ ಮಜ್ಜಿಗೆ (100 ಮಿ.ಲೀ/ಲೀ) ಮತ್ತು ಬೆಳ್ಳುಳ್ಳಿ ರಸ (15 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Ensure adequate potassium and organic nitrogen nutrition so plants do not senesce early.",
+      "Destroy volunteer potato plants and nightshade weeds around field bunds.",
+      "Rotate potato with cereals or pulses for at least 2–3 seasons."
+    ],
+    "prevention_kn": [
+      "ಬೆಳೆಗೆ ಸಮತೋಲಿತ ಸಾವಯವ ಸಾರಜನಕ ಮತ್ತು ಪೊಟ್ಯಾಶ್ ಒದಗಿಸಿ ಸಸ್ಯದ ಶಕ್ತಿ ಹೆಚ್ಚಿಸಿ.",
+      "ಹೊಲದ ಬದುಗಳಲ್ಲಿರುವ ಕಾಡು ಸಸ್ಯಗಳು ಮತ್ತು ಹಿಂದಿನ ಬೆಳೆಯ ಉಳಿದ ಗಿಡಗಳನ್ನು ನಾಶಪಡಿಸಿ.",
+      "2-3 ಹಂಗಾಮುಗಳ ಕಾಲ ಏಕದಳ ಅಥವಾ ದ್ವಿದಳ ಧಾನ್ಯಗಳೊಂದಿಗೆ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ."
+    ]
+  },
+  "Potato___Late_blight": {
+    "crop_id": "potato",
+    "crop_en": "Potato",
+    "crop_kn": "ಆಲೂಗಡ್ಡೆ",
+    "disease_en": "Potato Late Blight",
+    "disease_kn": "ಆಲೂಗಡ್ಡೆ ತಡವಾದ ಅಂಗಮಾರಿ ರೋಗ",
+    "pathogen": "Phytophthora infestans (Oomycete)",
+    "severity": "Critical",
+    "is_healthy": false,
+    "summary_en": "Rapidly expanding water-soaked dark lesions with pale green borders and white downy mildew underneath; can destroy entire fields within days.",
+    "summary_kn": "ತಿಳಿ ಹಸಿರು ಅಂಚು ಮತ್ತು ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಬೂಷ್ಟಿನೊಂದಿಗೆ ವೇಗವಾಗಿ ಹರಡುವ ಕಪ್ಪು ಕೊಳೆ ಕಲೆಗಳು; ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಸಂಪೂರ್ಣ ಬೆಳೆಯನ್ನು ನಾಶಪಡಿಸಬಹುದು.",
+    "symptoms_en": [
+      "Irregular water-soaked greenish-black lesions along leaf tips and margins",
+      "White cottony sporulation ring on the underside of leaves in morning dew",
+      "Blackened stems and foul-smelling wet rot on tubers"
+    ],
+    "symptoms_kn": [
+      "ಎಲೆಯ ತುದಿ ಮತ್ತು ಅಂಚುಗಳಲ್ಲಿ ವೇಗವಾಗಿ ಹರಡುವ ನೀರು ತುಂಬಿದ ಕಪ್ಪು-ಹಸಿರು ಕಲೆಗಳು",
+      "ಬೆಳಗಿನ ಇಬ್ಬನಿಯಲ್ಲಿ ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಹತ್ತಿಯಂತಹ ಬೂಷ್ಟು",
+      "ಕಾಂಡಗಳು ಕಪ್ಪಾಗಿ ಗಡ್ಡೆಗಳಲ್ಲಿ ದುರ್ವಾಸನೆಯುಕ್ತ ಕೊಳೆ ಉಂಟಾಗುವುದು"
+    ],
+    "organic_treatments_en": [
+      "Immediately spray 1% Bordeaux mixture (10 g copper sulfate + 10 g lime/L) or certified copper oxychloride every 5–7 days during fog/rain.",
+      "Alternate with Pseudomonas fluorescens (10 g/L) + Trichoderma viride (5 g/L) biological barrier spray.",
+      "Prune and bag heavily blighted lower leaves immediately; never compost late-blight debris."
+    ],
+    "organic_treatments_kn": [
+      "ಮಂಜು ಅಥವಾ ಮಳೆ ವಾತಾವರಣದಲ್ಲಿ ತಕ್ಷಣವೇ 5-7 ದಿನಕ್ಕೊಮ್ಮೆ 1% ಬೋರ್ಡೋ ದ್ರಾವಣ (10 ಗ್ರಾಂ ಮೈಲುತುತ್ತ + 10 ಗ್ರಾಂ ಸುಣ್ಣ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+      "ಜೈವಿಕ ನಿಯಂತ್ರಣಕ್ಕಾಗಿ ಪರ್ಯಾಯವಾಗಿ ಸ್ಯೂಡೋಮೊನಾಸ್ ಫ್ಲೋರೊಸೆನ್ಸ್ (10 ಗ್ರಾಂ/ಲೀ) ಮತ್ತು ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ (5 ಗ್ರಾಂ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+      "ತೀವ್ರವಾಗಿ ರೋಗಪೀಡಿತ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ತಕ್ಷಣ ಕಿತ್ತು ಚೀಲದಲ್ಲಿಟ್ಟು ದೂರದಲ್ಲಿ ನಾಶಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Plant certified disease-free seed tubers; inspect and discard any tubers with reddish-brown firm rot.",
+      "Hill soil high around plant bases (earthing up) to shield developing tubers from washing spores.",
+      "Avoid evening overhead irrigation and plant rows aligned with prevailing wind."
+    ],
+    "prevention_kn": [
+      "ಪ್ರಮಾಣೀಕೃತ ರೋಗಮುಕ್ತ ಬಿತ್ತನೆ ಗಡ್ಡೆಗಳನ್ನು ಮಾತ್ರ ಬಳಸಿ.",
+      "ಮಳೆ ನೀರಿನಿಂದ ರೋಗಾಣು ಗಡ್ಡೆಗಳಿಗೆ ಸೇರದಂತೆ ಗಿಡದ ಬುಡಕ್ಕೆ ಎತ್ತರವಾಗಿ ಮಣ್ಣು ಏರಿಸಿ (Earthing up).",
+      "ಸಂಜೆಯ ವೇಳೆ ತುಂತುರು ನೀರಾವರಿ ಮಾಡುವುದನ್ನು ನಿಲ್ಲಿಸಿ."
+    ]
+  },
+  "Potato___healthy": {
+    "crop_id": "potato",
+    "crop_en": "Potato",
+    "crop_kn": "ಆಲೂಗಡ್ಡೆ",
+    "disease_en": "Healthy Potato Leaf",
+    "disease_kn": "ಆರೋಗ್ಯಕರ ಆಲೂಗಡ್ಡೆ ಎಲೆ",
+    "pathogen": "None (Healthy)",
+    "severity": "None",
+    "is_healthy": true,
+    "summary_en": "Compound potato leaflets show crisp venation, rich emerald green tone, and no necrotic blight lesions.",
+    "summary_kn": "ಸ್ಪಷ್ಟವಾದ ನರಗಳು ಮತ್ತು ಗಾಢ ಹಸಿರು ಬಣ್ಣದೊಂದಿಗೆ ಯಾವುದೇ ಅಂಗಮಾರಿ ರೋಗವಿಲ್ಲದ ಆರೋಗ್ಯಕರ ಆಲೂಗಡ್ಡೆ ಎಲೆ.",
+    "symptoms_en": [
+      "Uniform healthy green compound leaflets",
+      "Zero concentric rings or water-soaked margins",
+      "Clean underside with no white downy growth"
+    ],
+    "symptoms_kn": [
+      "ಸಮನಾದ ಆರೋಗ್ಯಕರ ಹಸಿರು ಎಲೆಗಳು",
+      "ಯಾವುದೇ ಉಂಗುರ ಕಲೆಗಳು ಅಥವಾ ನೀರು ತುಂಬಿದ ಅಂಚುಗಳಿಲ್ಲ",
+      "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಬೂಷ್ಟು ರಹಿತ ಶುದ್ಧ ಮೇಲ್ಮೈ"
+    ],
+    "organic_treatments_en": [
+      "No disease treatment needed. Apply diluted Panchagavya (30 ml/L) at tuber initiation stage.",
+      "Spray Neem Oil (3 ml/L) every 15 days to deter aphids and whiteflies that transmit viruses."
+    ],
+    "organic_treatments_kn": [
+      "ಯಾವುದೇ ರೋಗ ಚಿಕಿತ್ಸೆ ಬೇಕಾಗಿಲ್ಲ. ಗಡ್ಡೆ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ಪಂಚಗವ್ಯ (30 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+      "ವೈರಸ್ ಹರಡುವ ಕೀಟಗಳನ್ನು ತಡೆಯಲು 15 ದಿನಕ್ಕೊಮ್ಮೆ ಬೇವಿನ ಎಣ್ಣೆ (3 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Maintain proper ridge-and-furrow drainage to prevent root waterlogging.",
+      "Check lower canopy after cool cloudy mornings."
+    ],
+    "prevention_kn": [
+      "ಬೇರುಗಳಲ್ಲಿ ನೀರು ನಿಲ್ಲದಂತೆ ಸರಿಯಾದ ಬೋದು ಮತ್ತು ಕಾಲುವೆ ವ್ಯವಸ್ಥೆ ಮಾಡಿ.",
+      "ತಂಪಾದ ಮೋಡ ಕವಿದ ಬೆಳಗಿನ ನಂತರ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಗಮನಿಸುತ್ತಿರಿ."
+    ]
+  },
+  "Tomato___Early_blight": {
+    "crop_id": "tomato",
+    "crop_en": "Tomato",
+    "crop_kn": "ಟೊಮ್ಯಾಟೊ",
+    "disease_en": "Tomato Early Blight",
+    "disease_kn": "ಟೊಮ್ಯಾಟೊ ಮುಂಗಾರು ಅಂಗಮಾರಿ ರೋಗ",
+    "pathogen": "Alternaria solani (Fungus)",
+    "severity": "Moderate",
+    "is_healthy": false,
+    "summary_en": "Characteristic dark brown concentric bullseye spots with yellow halos start on oldest lower leaves and slowly ascend the plant.",
+    "summary_kn": "ಹಳೆಯ ಕೆಳಗಿನ ಎಲೆಗಳ ಮೇಲೆ ಹಳದಿ ಅಂಚಿನೊಂದಿಗೆ ಕಂದು ಬಣ್ಣದ ಉಂಗುರ ಆಕಾರದ ಕಲೆಗಳು ಕಾಣಿಸಿಕೊಂಡು ನಿಧಾನವಾಗಿ ಮೇಲಕ್ಕೆ ಹರಡುತ್ತವೆ.",
+    "symptoms_en": [
+      "Brown-to-black circular bullseye lesions with concentric ridges",
+      "Bright yellow halo surrounding each spot, causing leaves to turn yellow and drop",
+      "Dark sunken lesions at stem base (collar rot) or near fruit calyx"
+    ],
+    "symptoms_kn": [
+      "ಉಂಗುರದಂತಹ ವೃತ್ತಾಕಾರದ ಕಂದು ಅಥವಾ ಕಪ್ಪು ಕಲೆಗಳು",
+      "ಪ್ರತಿ ಕಲೆಯ ಸುತ್ತಲೂ ಪ್ರಕಾಶಮಾನವಾದ ಹಳದಿ ಅಂಚು ಕಾಣಿಸಿಕೊಂಡು ಎಲೆಗಳು ಉದುರುತ್ತವೆ",
+      "ಕಾಂಡದ ಬುಡ ಅಥವಾ ಕಾಯಿಯ ತೊಟ್ಟಿನ ಬಳಿ ಕಪ್ಪು ಗುಳಿಗಳು"
+    ],
+    "organic_treatments_en": [
+      "Spray Trichoderma viride (5 g/L) + Neem Oil 1500 PPM (3 ml/L) thoroughly across both sides of leaves every 7 days.",
+      "Apply sour buttermilk spray (100 ml fermented buttermilk + 2 g turmeric/L water) to suppress Alternaria spores.",
+      "Foliar feed with seaweed extract or Vermiwash (50 ml/L) to help plants outgrow lower-leaf defoliation."
+    ],
+    "organic_treatments_kn": [
+      "7 ದಿನಗಳಿಗೊಮ್ಮೆ ಎಲೆಯ ಎರಡೂ ಬದಿಗಳಿಗೆ ತಾಗುವಂತೆ 5 ಗ್ರಾಂ ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ ಮತ್ತು 3 ಮಿ.ಲೀ ಬೇವಿನ ಎಣ್ಣೆ (1500 PPM) ಬೆರೆಸಿ ಸಿಂಪಡಿಸಿ.",
+      "ಶಿಲೀಂಧ್ರ ನಿಯಂತ್ರಣಕ್ಕೆ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 100 ಮಿ.ಲೀ ಹುಳಿ ಮಜ್ಜಿಗೆ ಮತ್ತು 2 ಗ್ರಾಂ ಅರಿಶಿನ ಬೆರೆಸಿ ಸಿಂಪಡಿಸಿ.",
+      "ಗಿಡದ ಬೆಳವಣಿಗೆ ಚೇತರಿಸಿಕೊಳ್ಳಲು ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 50 ಮಿ.ಲೀ ಎರೆಜಲ (ವರ್ಮಿವಾಶ್) ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Stake tomato vines upright and prune all leaves within 30 cm of the soil to prevent soil-splash infection.",
+      "Apply clean paddy straw mulch over raised beds.",
+      "Water strictly at the base in the morning rather than wetting foliage."
+    ],
+    "prevention_kn": [
+      "ಮಣ್ಣಿನ ಸಂಪರ್ಕ ತಪ್ಪಿಸಲು ಟೊಮ್ಯಾಟೊ ಗಿಡಗಳಿಗೆ ಆಧಾರ (ಸ್ಟೇಕಿಂಗ್) ನೀಡಿ ನೆಲದಿಂದ 30 ಸೆಂ.ಮೀ ಎತ್ತರದವರೆಗಿನ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ.",
+      "ಮಡಿಗಳ ಮೇಲೆ ಶುದ್ಧ ಭತ್ತದ ಹುಲ್ಲಿನ ಹೊದಿಕೆ (ಮಲ್ಚಿಂಗ್) ಹಾಕಿ.",
+      "ಎಲೆಗಳನ್ನು ಒದ್ದೆ ಮಾಡದೆ ಬೆಳಗಿನ ವೇಳೆ ಗಿಡದ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರು ಹಾಯಿಸಿ."
+    ]
+  },
+  "Tomato___Late_blight": {
+    "crop_id": "tomato",
+    "crop_en": "Tomato",
+    "crop_kn": "ಟೊಮ್ಯಾಟೊ",
+    "disease_en": "Tomato Late Blight",
+    "disease_kn": "ಟೊಮ್ಯಾಟೊ ತಡವಾದ ಅಂಗಮಾರಿ ರೋಗ",
+    "pathogen": "Phytophthora infestans (Oomycete)",
+    "severity": "Critical",
+    "is_healthy": false,
+    "summary_en": "Fast-moving greasy olive-black blotches on leaves and brown streaks on stems; spreads explosively in cool wet weather.",
+    "summary_kn": "ತಂಪು ಮತ್ತು ತೇವಾಂಶವಿರುವ ವಾತಾವರಣದಲ್ಲಿ ವೇಗವಾಗಿ ಹರಡುವ ಎಣ್ಣೆಯಂತಹ ಕಪ್ಪು-ಹಸಿರು ಮಚ್ಚೆಗಳು ಹಾಗೂ ಕಾಂಡದ ಮೇಲೆ ಕಂದು ಪಟ್ಟೆಗಳು.",
+    "symptoms_en": [
+      "Large irregular greasy dark green to purplish-black blotches on leaves",
+      "Pale whitish mold ring visible on leaf underside at dawn",
+      "Dark brown watery streaks on stems and firm dark brown blotches on green tomatoes"
+    ],
+    "symptoms_kn": [
+      "ಎಲೆಗಳ ಮೇಲೆ ದೊಡ್ಡದಾದ ಎಣ್ಣೆಯಂತಹ ಕಡು ಹಸಿರು ಅಥವಾ ಕಪ್ಪು ಮಚ್ಚೆಗಳು",
+      "ಬೆಳಗಿನ ಜಾವ ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಬಣ್ಣದ ಬೂಷ್ಟಿನ ಉಂಗುರ",
+      "ಕಾಂಡಗಳ ಮೇಲೆ ಕಪ್ಪು-ಕಂದು ಪಟ್ಟೆಗಳು ಮತ್ತು ಹಸಿ ಟೊಮ್ಯಾಟೊ ಕಾಯಿಗಳ ಮೇಲೆ ಗಟ್ಟಿ ಕಂದು ಕೊಳೆ"
+    ],
+    "organic_treatments_en": [
+      "Act immediately: spray 1% Bordeaux mixture (10 g copper sulfate + 10 g lime/L) or organic copper soap every 5–7 days while wet conditions persist.",
+      "Supplement with Pseudomonas fluorescens (10 g/L) + Bacillus subtilis (5 g/L) between copper applications.",
+      "Remove and bury heavily infected plants immediately to save adjacent healthy rows."
+    ],
+    "organic_treatments_kn": [
+      "ತಕ್ಷಣ ಕ್ರಮ ಕೈಗೊಳ್ಳಿ: ಮಳೆ ಅಥವಾ ತೇವಾಂಶ ಮುಂದುವರಿದರೆ 5-7 ದಿನಕ್ಕೊಮ್ಮೆ 1% ಬೋರ್ಡೋ ದ್ರಾವಣ (10 ಗ್ರಾಂ ಮೈಲುತುತ್ತ + 10 ಗ್ರಾಂ ಸುಣ್ಣ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+      "ನಡುವೆ ಜೈವಿಕ ನಿಯಂತ್ರಣಕ್ಕಾಗಿ ಸ್ಯೂಡೋಮೊನಾಸ್ ಫ್ಲೋರೊಸೆನ್ಸ್ (10 ಗ್ರಾಂ/ಲೀ) ಮತ್ತು ಬ್ಯಾಸಿಲಸ್ ಸಬ್‌ಟಿಲಿಸ್ (5 ಗ್ರಾಂ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+      "ಹತ್ತಿರದ ಆರೋಗ್ಯಕರ ಗಿಡಗಳನ್ನು ಉಳಿಸಲು ತೀವ್ರವಾಗಿ ರೋಗಪೀಡಿತ ಗಿಡಗಳನ್ನು ತಕ್ಷಣ ಕಿತ್ತು ಮಣ್ಣಿನಲ್ಲಿ ಹೂತುಹಾಕಿ."
+    ],
+    "prevention_en": [
+      "Grow tomatoes under polyhouse rain shelters or well-spaced staked rows aligned with airflow.",
+      "Avoid planting tomatoes near potato plots, which share Phytophthora infestans.",
+      "Apply Trichoderma-fortified compost at transplanting to prime systemic resistance."
+    ],
+    "prevention_kn": [
+      "ಗಾಳಿ ಸರಾಗವಾಗಿ ಆಡುವಂತೆ ಸಾಲುಗಳ ನಡುವೆ ಸಾಕಷ್ಟು ಅಂತರವಿಟ್ಟು ಬೆಳೆಸಿ.",
+      "ಆಲೂಗಡ್ಡೆ ಹೊಲದ ಪಕ್ಕದಲ್ಲಿ ಟೊಮ್ಯಾಟೊ ಬೆಳೆಯುವುದನ್ನು ತಪ್ಪಿಸಿ (ಎರಡಕ್ಕೂ ಒಂದೇ ರೋಗಾಣು ಬರುತ್ತದೆ).",
+      "ನಾಟಿ ಮಾಡುವಾಗ ಟ್ರೈಕೋಡರ್ಮಾ ಮಿಶ್ರಿತ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ ಬಳಸಿ."
+    ]
+  },
+  "Tomato___healthy": {
+    "crop_id": "tomato",
+    "crop_en": "Tomato",
+    "crop_kn": "ಟೊಮ್ಯಾಟೊ",
+    "disease_en": "Healthy Tomato Leaf",
+    "disease_kn": "ಆರೋಗ್ಯಕರ ಟೊಮ್ಯಾಟೊ ಎಲೆ",
+    "pathogen": "None (Healthy)",
+    "severity": "None",
+    "is_healthy": true,
+    "summary_en": "Healthy compound tomato foliage showing rich green chlorophyll, clear leaflets, and zero blight or viral symptoms.",
+    "summary_kn": "ಗಾಢ ಹಸಿರು ಬಣ್ಣದ ಎಲೆಗಳು ಮತ್ತು ಶುದ್ಧ ನರಗಳೊಂದಿಗೆ ಯಾವುದೇ ಅಂಗಮಾರಿ ಅಥವಾ ವೈರಸ್ ಲಕ್ಷಣಗಳಿಲ್ಲದ ಆರೋಗ್ಯಕರ ಟೊಮ್ಯಾಟೊ ಎಲೆ.",
+    "symptoms_en": [
+      "Vibrant uniform green compound leaflets",
+      "No concentric rings, greasy blotches, or leaf curl",
+      "Strong stem trichomes and healthy turgor"
+    ],
+    "symptoms_kn": [
+      "ಪ್ರಕಾಶಮಾನವಾದ ಸಮನಾದ ಹಸಿರು ಎಲೆಗಳು",
+      "ಯಾವುದೇ ಉಂಗುರ ಕಲೆಗಳು, ಕೊಳೆ ಅಥವಾ ಎಲೆ ಮುರುಟು ಇಲ್ಲ",
+      "ಬಲಿಷ್ಠವಾದ ಕಾಂಡ ಮತ್ತು ಆರೋಗ್ಯಕರ ಎಲೆ ರಚನೆ"
+    ],
+    "organic_treatments_en": [
+      "No curative treatment required. Apply Panchagavya (30 ml/L) or Jeevamrutha foliar spray every 15 days for higher fruit set.",
+      "Preventive Neem Oil (3 ml/L) spray every 20 days keeps whiteflies and leaf miners away."
+    ],
+    "organic_treatments_kn": [
+      "ಯಾವುದೇ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿಲ್ಲ. ಹೆಚ್ಚಿನ ಹೂವು ಮತ್ತು ಕಾಯಿ ಕಟ್ಟಲು 15 ದಿನಕ್ಕೊಮ್ಮೆ ಪಂಚಗವ್ಯ (30 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ.",
+      "ಬಿಳಿ ನೊಣ ಮತ್ತು ಎಲೆ ಸುರಂಗ ಹುಳುಗಳನ್ನು ತಡೆಯಲು 20 ದಿನಕ್ಕೊಮ್ಮೆ ಬೇವಿನ ಎಣ್ಣೆ (3 ಮಿ.ಲೀ/ಲೀ) ಸಿಂಪಡಿಸಿ."
+    ],
+    "prevention_en": [
+      "Maintain drip irrigation schedule and mulched beds to stabilize soil moisture.",
+      "Install yellow sticky traps (10 per acre) for early whitefly monitoring."
+    ],
+    "prevention_kn": [
+      "ಮಣ್ಣಿನ ತೇವಾಂಶ ಸಮತೋಲನಕ್ಕಾಗಿ ಹನಿ ನೀರಾವರಿ ಮತ್ತು ಮಲ್ಚಿಂಗ್ ಮುಂದುವರಿಸಿ.",
+      "ಕೀಟಗಳ ಮೇಲ್ವಿಚಾರಣೆಗಾಗಿ ಎಕರೆಗೆ 10 ಹಳದಿ ಅಂಟು ಬಲೆಗಳನ್ನು (Yellow sticky traps) ಅಳವಡಿಸಿ."
+    ]
+  }
+}

@@ -1,4 +1,15 @@
+<<<<<<< HEAD
 venv/
 .venv/
 __pycache__/
 *.pyc
+=======
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+>>>>>>> 9877a50aed453251518aa406fb9ddfb5aabad6d4

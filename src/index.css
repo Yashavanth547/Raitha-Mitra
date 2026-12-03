@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-canvas: #121914;
+    --bg-surface: #18221b;
+    --bg-elevated: #1e2a22;
+    --border-hairline: rgba(163, 230, 53, 0.14);
+    --border-subtle: rgba(238, 244, 239, 0.08);
+    --accent-lime: #a3e635;
+    --accent-lime-hover: #bef264;
+    --text-primary: #eef4ef;
+    --text-muted: #98a99c;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", "Noto Sans Kannada", sans-serif;
+    background-color: #121914;
+    color: #eef4ef;
+    letter-spacing: 0.01em;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "JetBrains Mono", monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
