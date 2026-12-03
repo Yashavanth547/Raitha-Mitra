@@ -1,13 +1,13 @@
 Flask==3.0.3
 Flask-Babel==4.0.0
 tensorflow-cpu
-torch==2.5.1
-torchvision==0.20.1
+torch==2.10.0
+torchvision
 ftfy==6.2.0
 regex==2024.5.15
 tqdm==4.66.4
 git+https://github.com/openai/CLIP.git
 Pillow==10.4.0
-numpy==1.26.4
+numpy==2.0.0
 Werkzeug==3.0.3
 gunicorn==22.0.0
